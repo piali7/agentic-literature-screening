@@ -1,0 +1,49 @@
+{
+  "papers": 240,
+  "agent_seconds_measured": 120.7,
+  "agent_seconds_per_paper": 0.503,
+  "rejected_lines": 0,
+  "kept": 76,
+  "scenarios": {
+    "30 s per paper": {
+      "sample": {
+        "papers": 240,
+        "two_people_min": 240.0,
+        "agent_min": 2.0,
+        "person_checking_min": 38.0,
+        "agent_plus_person_min": 40.0,
+        "saved_pct": 83.3,
+        "saved_pct_if_only_one_person_screened": 66.7
+      },
+      "whole_pool_projected": {
+        "papers": 2404,
+        "two_people_min": 2404.0,
+        "agent_min": 20.2,
+        "person_checking_min": 178.5,
+        "agent_plus_person_min": 198.7,
+        "saved_pct": 91.7,
+        "saved_pct_if_only_one_person_screened": 83.5
+      }
+    },
+    "60 s per paper": {
+      "sample": {
+        "papers": 240,
+        "two_people_min": 480.0,
+        "agent_min": 2.0,
+        "person_checking_min": 76.0,
+        "agent_plus_person_min": 78.0,
+        "saved_pct": 83.7,
+        "saved_pct_if_only_one_person_screened": 67.5
+      },
+      "whole_pool_projected": {
+        "papers": 2404,
+        "two_people_min": 4808.0,
+        "agent_min": 20.2,
+        "person_checking_min": 357.0,
+        "agent_plus_person_min": 377.2,
+        "saved_pct": 92.2,
+        "saved_pct_if_only_one_person_screened": 84.3
+      }
+    }
+  }
+}

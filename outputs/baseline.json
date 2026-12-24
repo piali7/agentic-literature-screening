@@ -1,0 +1,14 @@
+{
+  "disease + drug words": {
+    "final_include": "20/24",
+    "abstract_include_only": "33/36",
+    "exclude": "99/180",
+    "left_for_people_in_pool": 1357
+  },
+  "same, minus reviews, letters and case reports": {
+    "final_include": "20/24",
+    "abstract_include_only": "29/36",
+    "exclude": "46/180",
+    "left_for_people_in_pool": 669
+  }
+}

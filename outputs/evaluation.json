@@ -1,0 +1,220 @@
+{
+  "n": 240,
+  "decisions": {
+    "exclude": 164,
+    "unsure": 19,
+    "include": 57
+  },
+  "reasons": {
+    "E1": 37,
+    "U1": 19,
+    "E4": 15,
+    "I1": 57,
+    "E2": 27,
+    "E3": 85
+  },
+  "final_included_studies": {
+    "kept": 24,
+    "n": 24,
+    "rate": 1.0,
+    "ci95": [
+      0.862,
+      1
+    ]
+  },
+  "other_full_text_studies": {
+    "kept": 31,
+    "n": 36,
+    "rate": 0.8611,
+    "ci95": [
+      0.7134,
+      0.9392
+    ]
+  },
+  "expert_excluded": {
+    "kept": 21,
+    "n": 180,
+    "rate": 0.1167,
+    "ci95": [
+      0.0776,
+      0.1718
+    ]
+  },
+  "estimate_for_whole_pool": {
+    "pool": 2404,
+    "kept_for_people": 357,
+    "share_removed": 0.8513,
+    "recall_vs_expert_first_pass": 0.8948,
+    "agreement_with_experts": 0.8838
+  },
+  "missed": [
+    {
+      "id": "R080",
+      "stratum": "abstract_include_only",
+      "title": "Geographic variations in Wilson's disease.",
+      "reason": "E3",
+      "quote": "Review",
+      "has_abstract": true
+    },
+    {
+      "id": "R095",
+      "stratum": "abstract_include_only",
+      "title": "Neurological impairment and recovery in Wilson's disease: evidence from PET and MRI.",
+      "reason": "E2",
+      "quote": "positron emission tomography (PET)",
+      "has_abstract": true
+    },
+    {
+      "id": "R164",
+      "stratum": "abstract_include_only",
+      "title": "Plasma copper and antioxidant status in Wilson's disease.",
+      "reason": "E2",
+      "quote": "Plasma copper and antioxidant status in Wilson's disease",
+      "has_abstract": true
+    },
+    {
+      "id": "R174",
+      "stratum": "abstract_include_only",
+      "title": "MRI of the brain in Wilson disease: T2 signal loss under therapy.",
+      "reason": "E3",
+      "quote": "Repeat examinations in a de novo patient",
+      "has_abstract": true
+    },
+    {
+      "id": "R204",
+      "stratum": "abstract_include_only",
+      "title": "HEPATOLENTICULAR DEGENERATION (WILSON'S DISEASE). TWO DIFFERENT COMPONENTS.",
+      "reason": "E2",
+      "quote": "TWO DIFFERENT COMPONENTS",
+      "has_abstract": false
+    }
+  ],
+  "kept_but_experts_excluded": [
+    {
+      "id": "R002",
+      "title": "The varied manifestations of Wilson's disease.",
+      "decision": "unsure",
+      "has_abstract": false
+    },
+    {
+      "id": "R005",
+      "title": "Prevention of Wilson's disease by penicillamine?",
+      "decision": "unsure",
+      "has_abstract": false
+    },
+    {
+      "id": "R014",
+      "title": "[Stomatitis caused by D-penicillamine].",
+      "decision": "unsure",
+      "has_abstract": false
+    },
+    {
+      "id": "R037",
+      "title": "Penicillamine, a new oral therapy for Wilson's disease.",
+      "decision": "unsure",
+      "has_abstract": false
+    },
+    {
+      "id": "R048",
+      "title": "Elastosis perforans serpiginosa during penicillamine therapy for Wilson disease.",
+      "decision": "unsure",
+      "has_abstract": false
+    },
+    {
+      "id": "R051",
+      "title": "Evoked potentials in assessment and follow-up of patients with Wilson's disease.",
+      "decision": "include",
+      "has_abstract": true
+    },
+    {
+      "id": "R062",
+      "title": "Wilson's disease: clinical presentation and use of prognostic index.",
+      "decision": "include",
+      "has_abstract": true
+    },
+    {
+      "id": "R074",
+      "title": "[immunohistologic findings of kidney biopsies in Wilson's disease].",
+      "decision": "include",
+      "has_abstract": true
+    },
+    {
+      "id": "R096",
+      "title": "Chronic hepatitis as a first manifestation of Wilson's disease.",
+      "decision": "unsure",
+      "has_abstract": false
+    },
+    {
+      "id": "R110",
+      "title": "Persistence with treatment in patients with Wilson disease.",
+      "decision": "include",
+      "has_abstract": true
+    },
+    {
+      "id": "R135",
+      "title": "Wilson's disease in childhood. A plea for increased awareness.",
+      "decision": "unsure",
+      "has_abstract": true
+    },
+    {
+      "id": "R136",
+      "title": "Penicillamine for tubular dysfunction in Wilson's disease.",
+      "decision": "unsure",
+      "has_abstract": false
+    },
+    {
+      "id": "R140",
+      "title": "Lupus-like syndrome induced by D-penicillamine in Wilson's disease.",
+      "decision": "unsure",
+      "has_abstract": false
+    },
+    {
+      "id": "R145",
+      "title": "Successful pregnancies and abortions in symptomatic and asymptomatic Wilson's disease.",
+      "decision": "unsure",
+      "has_abstract": true
+    },
+    {
+      "id": "R158",
+      "title": "[Our experience with the treatment of Wilson's disease by penicillamine].",
+      "decision": "unsure",
+      "has_abstract": false
+    },
+    {
+      "id": "R162",
+      "title": "Long-term treatment of Wilson's disease with triethylene tetramine dihydrochloride (trientine).",
+      "decision": "include",
+      "has_abstract": true
+    },
+    {
+      "id": "R169",
+      "title": "Wilson's disease: long-term follow-up of a cohort of 24 patients treated with D-penicillamine.",
+      "decision": "include",
+      "has_abstract": true
+    },
+    {
+      "id": "R184",
+      "title": "Revised King's College score for liver transplantation in adult patients with Wilson's disease.",
+      "decision": "unsure",
+      "has_abstract": true
+    },
+    {
+      "id": "R210",
+      "title": "Zinc as a treatment for Wilson's disease--an orphan among orphans.",
+      "decision": "unsure",
+      "has_abstract": false
+    },
+    {
+      "id": "R232",
+      "title": "Zinc monotherapy from time of diagnosis for young pediatric patients with presymptomatic Wilson disease.",
+      "decision": "include",
+      "has_abstract": true
+    },
+    {
+      "id": "R234",
+      "title": "Wilson's disease revisited in the tropics.",
+      "decision": "include",
+      "has_abstract": true
+    }
+  ]
+}

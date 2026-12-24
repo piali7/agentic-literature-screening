@@ -1,0 +1,240 @@
+{"id": "R001", "decision": "exclude", "reason": "E1", "quote": "post-MI diabetics", "batch": 1}
+{"id": "R002", "decision": "unsure", "reason": "U1", "quote": "The varied manifestations of Wilson's disease", "batch": 1}
+{"id": "R003", "decision": "exclude", "reason": "E4", "quote": "Atp7b null mice", "batch": 1}
+{"id": "R004", "decision": "include", "reason": "I1", "quote": "retrospective review of the medical notes of 16 of 96 (17%) children diagnosed with WD", "batch": 1}
+{"id": "R005", "decision": "unsure", "reason": "U1", "quote": "Prevention of Wilson's disease by penicillamine?", "batch": 1}
+{"id": "R006", "decision": "unsure", "reason": "U1", "quote": "The effects of penicillamine and versenate in the treatment of Wilson's disease", "batch": 1}
+{"id": "R007", "decision": "exclude", "reason": "E2", "quote": "typical and atypical MR findings of brain abnormalities in Wilson's disease", "batch": 1}
+{"id": "R008", "decision": "exclude", "reason": "E3", "quote": "We report on a patient with 2 Mendelian diseases", "batch": 1}
+{"id": "R009", "decision": "exclude", "reason": "E3", "quote": "Case Reports", "batch": 1}
+{"id": "R010", "decision": "include", "reason": "I1", "quote": "Fifty four of all subjects (81.8%) started the treatment with d-penicillamine, compared with zinc (12.1%) and trientine (6.1%)", "batch": 1}
+{"id": "R011", "decision": "exclude", "reason": "E1", "quote": "evaluate therapies for neurodegenerative disease", "batch": 1}
+{"id": "R012", "decision": "unsure", "reason": "U1", "quote": "General characteristics of 142 cases and prognosis", "batch": 1}
+{"id": "R013", "decision": "exclude", "reason": "E3", "quote": "a case report and literature review", "batch": 1}
+{"id": "R014", "decision": "unsure", "reason": "U1", "quote": "Stomatitis caused by D-penicillamine", "batch": 1}
+{"id": "R015", "decision": "include", "reason": "I1", "quote": "The degree of fibrosis was significantly lower in the D-penicillamine group than it was in the non-D-penicillamine group", "batch": 1}
+{"id": "R016", "decision": "exclude", "reason": "E3", "quote": "case report", "batch": 1}
+{"id": "R017", "decision": "exclude", "reason": "E3", "quote": "We report a case of a 19-year-old woman", "batch": 1}
+{"id": "R018", "decision": "exclude", "reason": "E3", "quote": "A case of late presentation of Wilson's disease", "batch": 1}
+{"id": "R019", "decision": "exclude", "reason": "E3", "quote": "in a brother and a sister", "batch": 1}
+{"id": "R020", "decision": "exclude", "reason": "E4", "quote": "Wilson's disease model rats", "batch": 1}
+{"id": "R021", "decision": "include", "reason": "I1", "quote": "All patients had improved liver function tests and hemoglobin levels after treatment with D-penicillamine, trientine and zinc", "batch": 1}
+{"id": "R022", "decision": "unsure", "reason": "U1", "quote": "Observations in 27 cases", "batch": 1}
+{"id": "R023", "decision": "exclude", "reason": "E3", "quote": "A case of Wilson's disease recovering", "batch": 1}
+{"id": "R024", "decision": "include", "reason": "I1", "quote": "we evaluated long-term outcomes of three treatment regimens (D-penicillamine, zinc or both)", "batch": 1}
+{"id": "R025", "decision": "exclude", "reason": "E4", "quote": "in mice", "batch": 1}
+{"id": "R026", "decision": "include", "reason": "I1", "quote": "Sixteen patients were treated with zinc salts and 5 with D-penicillamine", "batch": 1}
+{"id": "R027", "decision": "include", "reason": "I1", "quote": "12 WD patients treated with zinc and/or penicillamine who underwent multiple follow-up liver biopsies", "batch": 1}
+{"id": "R028", "decision": "include", "reason": "I1", "quote": "The treatment was based on D-penicillamine and/or zinc sulfate", "batch": 1}
+{"id": "R029", "decision": "exclude", "reason": "E3", "quote": "Letter", "batch": 1}
+{"id": "R030", "decision": "exclude", "reason": "E3", "quote": "Review", "batch": 1}
+{"id": "R031", "decision": "exclude", "reason": "E3", "quote": "A 26-year-old man developed an unusual repetitive, nonproductive cough", "batch": 1}
+{"id": "R032", "decision": "exclude", "reason": "E3", "quote": "A Review for the General Pediatrician", "batch": 1}
+{"id": "R033", "decision": "exclude", "reason": "E3", "quote": "We report a patient presenting with partial status epilepticus", "batch": 1}
+{"id": "R034", "decision": "exclude", "reason": "E1", "quote": "Patients with epilepsy may suffer from renal or hepatic diseases", "batch": 1}
+{"id": "R035", "decision": "exclude", "reason": "E2", "quote": "Atypical MRI features of Wilson's disease", "batch": 1}
+{"id": "R036", "decision": "exclude", "reason": "E3", "quote": "Letter", "batch": 1}
+{"id": "R037", "decision": "unsure", "reason": "U1", "quote": "Penicillamine, a new oral therapy for Wilson's disease", "batch": 1}
+{"id": "R038", "decision": "exclude", "reason": "E3", "quote": "a report of two cases", "batch": 1}
+{"id": "R039", "decision": "include", "reason": "I1", "quote": "Treated patients received D-penicillamine or trientine for a total of 264 patient-years", "batch": 1}
+{"id": "R040", "decision": "include", "reason": "I1", "quote": "We have treated 9 patients who presented with hepatic decompensation resulting from Wilson's disease with a combination of trientine and zinc", "batch": 1}
+{"id": "R041", "decision": "include", "reason": "I1", "quote": "All patients had been initially treated with either penicillamine (23) or zinc sulfate (12)", "batch": 2}
+{"id": "R042", "decision": "exclude", "reason": "E2", "quote": "Magnetic resonance imaging studies on 3 cases with Wilson's disease", "batch": 2}
+{"id": "R043", "decision": "exclude", "reason": "E2", "quote": "We compared the immunologic measurement with the enzymatic assessment of oxidase activity", "batch": 2}
+{"id": "R044", "decision": "include", "reason": "I1", "quote": "Chelation therapy was the first line of therapy for all patients except one", "batch": 2}
+{"id": "R045", "decision": "exclude", "reason": "E3", "quote": "In this review the chemical characteristics, properties and uses of the most common chelating agents", "batch": 2}
+{"id": "R046", "decision": "include", "reason": "I1", "quote": "Of the 90% of patients who were first treated with penicillamine, 31% deteriorated initially despite therapy", "batch": 2}
+{"id": "R047", "decision": "exclude", "reason": "E3", "quote": "The author reviews the pathophysiology of the disorder", "batch": 2}
+{"id": "R048", "decision": "unsure", "reason": "U1", "quote": "Elastosis perforans serpiginosa during penicillamine therapy for Wilson disease", "batch": 2}
+{"id": "R049", "decision": "include", "reason": "I1", "quote": "An open study of 33 patients treated for 8 weeks each", "batch": 2}
+{"id": "R050", "decision": "exclude", "reason": "E2", "quote": "Hemolytic anemia of Wilson's disease", "batch": 2}
+{"id": "R051", "decision": "include", "reason": "I1", "quote": "Treatment of 9 patients with Wilson's disease was prospectively studied", "batch": 2}
+{"id": "R052", "decision": "exclude", "reason": "E1", "quote": "Liver disease in pregnancy", "batch": 2}
+{"id": "R053", "decision": "exclude", "reason": "E2", "quote": "deep brain stimulation", "batch": 2}
+{"id": "R054", "decision": "exclude", "reason": "E2", "quote": "Hepatic copper and metallothionein distribution in Wilson's disease", "batch": 2}
+{"id": "R055", "decision": "exclude", "reason": "E1", "quote": "Diagnosis and management of acute liver failure", "batch": 2}
+{"id": "R056", "decision": "include", "reason": "I1", "quote": "After initiation of treatment (d-penicillamine and zinc salts), 79% of patients had a stable or improved course of disease", "batch": 2}
+{"id": "R057", "decision": "exclude", "reason": "E3", "quote": "Editorial", "batch": 2}
+{"id": "R058", "decision": "exclude", "reason": "E3", "quote": "Letter", "batch": 2}
+{"id": "R059", "decision": "exclude", "reason": "E3", "quote": "We present a case of refractory rickets", "batch": 2}
+{"id": "R060", "decision": "exclude", "reason": "E1", "quote": "Nutrients for prevention and treatment of mental health disorders", "batch": 2}
+{"id": "R061", "decision": "include", "reason": "I1", "quote": "All patients were treated with either D-penicillamine or trientine chloride, or both", "batch": 2}
+{"id": "R062", "decision": "include", "reason": "I1", "quote": "the results of treatment in Wilson's disease are so dependent on the stage at which penicillamine therapy is started", "batch": 2}
+{"id": "R063", "decision": "exclude", "reason": "E3", "quote": "Review", "batch": 2}
+{"id": "R064", "decision": "exclude", "reason": "E1", "quote": "excessive zinc-containing denture adhesive", "batch": 2}
+{"id": "R065", "decision": "exclude", "reason": "E3", "quote": "Editorial", "batch": 2}
+{"id": "R066", "decision": "exclude", "reason": "E3", "quote": "We report a 13-year-old girl", "batch": 3}
+{"id": "R067", "decision": "exclude", "reason": "E3", "quote": "A young woman is described in whom symptomatic porphyria cutanea tarda", "batch": 3}
+{"id": "R068", "decision": "exclude", "reason": "E2", "quote": "to study the pattern of excretion of copper", "batch": 3}
+{"id": "R069", "decision": "include", "reason": "I1", "quote": "326 patients receiving D-penicillamine and 141 receiving trientine", "batch": 3}
+{"id": "R070", "decision": "exclude", "reason": "E3", "quote": "We have reviewed the last 10 years of literature on TM therapy", "batch": 3}
+{"id": "R071", "decision": "exclude", "reason": "E1", "quote": "lessons from genetic disorders of copper trafficking", "batch": 3}
+{"id": "R072", "decision": "exclude", "reason": "E1", "quote": "The role of zinc in liver cirrhosis", "batch": 3}
+{"id": "R073", "decision": "exclude", "reason": "E1", "quote": "copper and iron in neurodegenerative diseases", "batch": 3}
+{"id": "R074", "decision": "include", "reason": "I1", "quote": "In 9 of these patients a slight (4 patients) or a strong proteinuria (5 patients) appeared during the therapy with D-penicillamine", "batch": 3}
+{"id": "R075", "decision": "exclude", "reason": "E3", "quote": "Letter", "batch": 3}
+{"id": "R076", "decision": "exclude", "reason": "E3", "quote": "Case Reports", "batch": 3}
+{"id": "R077", "decision": "exclude", "reason": "E3", "quote": "A patient with untreated Wilson's disease", "batch": 3}
+{"id": "R078", "decision": "exclude", "reason": "E3", "quote": "Authors review the pathogenesis, symptoms and diagnosis of Wilson's disease", "batch": 3}
+{"id": "R079", "decision": "exclude", "reason": "E3", "quote": "Case Reports", "batch": 3}
+{"id": "R080", "decision": "exclude", "reason": "E3", "quote": "Review", "batch": 3}
+{"id": "R081", "decision": "exclude", "reason": "E2", "quote": "Detailed evoked potentials (EPs) were studied in 52 patients", "batch": 3}
+{"id": "R082", "decision": "exclude", "reason": "E1", "quote": "The diagnostic application of specific anti-procollagen sera", "batch": 3}
+{"id": "R083", "decision": "exclude", "reason": "E3", "quote": "Case Reports", "batch": 3}
+{"id": "R084", "decision": "exclude", "reason": "E3", "quote": "Case Reports", "batch": 3}
+{"id": "R085", "decision": "exclude", "reason": "E3", "quote": "Letter", "batch": 3}
+{"id": "R086", "decision": "include", "reason": "I1", "quote": "Disease duration, treatment type (d-penicillamine or zinc sulfate)", "batch": 3}
+{"id": "R087", "decision": "exclude", "reason": "E3", "quote": "Letter", "batch": 3}
+{"id": "R088", "decision": "exclude", "reason": "E2", "quote": "MRI is an efficient method for studying involvement of the central nervous system in Wilson's disease", "batch": 3}
+{"id": "R089", "decision": "exclude", "reason": "E1", "quote": "Acquired hepatocerebral degeneration", "batch": 3}
+{"id": "R090", "decision": "include", "reason": "I1", "quote": "We assessed long-term outcomes of different treatments", "batch": 3}
+{"id": "R091", "decision": "exclude", "reason": "E2", "quote": "Magnetic brain stimulation was performed on 24 patients with Wilson's disease", "batch": 4}
+{"id": "R092", "decision": "exclude", "reason": "E3", "quote": "Letter", "batch": 4}
+{"id": "R093", "decision": "exclude", "reason": "E1", "quote": "Transcranial magnetic stimulation in child neurology", "batch": 4}
+{"id": "R094", "decision": "include", "reason": "I1", "quote": "34 patients received d-P and 33 Zn as the primary treatment", "batch": 4}
+{"id": "R095", "decision": "exclude", "reason": "E2", "quote": "positron emission tomography (PET)", "batch": 4}
+{"id": "R096", "decision": "unsure", "reason": "U1", "quote": "Chronic hepatitis as a first manifestation of Wilson's disease", "batch": 4}
+{"id": "R097", "decision": "exclude", "reason": "E3", "quote": "A case report", "batch": 4}
+{"id": "R098", "decision": "exclude", "reason": "E3", "quote": "Case Reports", "batch": 4}
+{"id": "R099", "decision": "exclude", "reason": "E1", "quote": "newly diagnosed glioblastoma multiforme", "batch": 4}
+{"id": "R100", "decision": "exclude", "reason": "E3", "quote": "We describe a 17-year-old girl", "batch": 4}
+{"id": "R101", "decision": "include", "reason": "I1", "quote": "Our aim was to assess treatment response to different therapies in a cohort of WD patients", "batch": 4}
+{"id": "R102", "decision": "exclude", "reason": "E4", "quote": "high-throughput chemistry", "batch": 4}
+{"id": "R103", "decision": "include", "reason": "I1", "quote": "receiving either D-penicillamine (DPA) or zinc sulfate (ZS) as first-line therapy", "batch": 4}
+{"id": "R104", "decision": "exclude", "reason": "E3", "quote": "a review", "batch": 4}
+{"id": "R105", "decision": "exclude", "reason": "E1", "quote": "The molecular basis of memory", "batch": 4}
+{"id": "R106", "decision": "exclude", "reason": "E2", "quote": "Diagnosis of Wilson's disease in an asymptomatic sibling", "batch": 4}
+{"id": "R107", "decision": "unsure", "reason": "U1", "quote": "apropos of 20 cases", "batch": 4}
+{"id": "R108", "decision": "exclude", "reason": "E2", "quote": "penicillamine challenge test in the diagnosis of Wilson's disease", "batch": 4}
+{"id": "R109", "decision": "exclude", "reason": "E1", "quote": "antiangiogenic strategy in cancer", "batch": 4}
+{"id": "R110", "decision": "include", "reason": "I1", "quote": "Our analysis did not reveal differences in persistence with d-penicillamine and zinc sulphate use or efficacy of prescribed medication", "batch": 4}
+{"id": "R111", "decision": "exclude", "reason": "E1", "quote": "18 patients with rheumatoid arthritis", "batch": 4}
+{"id": "R112", "decision": "exclude", "reason": "E1", "quote": "risk of autism spectrum disorders", "batch": 4}
+{"id": "R113", "decision": "include", "reason": "I1", "quote": "Patients were undergoing treatment with penicillamine (7 patients) or zinc salts (31 patients)", "batch": 4}
+{"id": "R114", "decision": "exclude", "reason": "E3", "quote": "Review", "batch": 4}
+{"id": "R115", "decision": "exclude", "reason": "E2", "quote": "radiocopper loading test abnormalities in Wilson's disease", "batch": 4}
+{"id": "R116", "decision": "exclude", "reason": "E3", "quote": "Review", "batch": 5}
+{"id": "R117", "decision": "exclude", "reason": "E3", "quote": "Case Reports", "batch": 5}
+{"id": "R118", "decision": "exclude", "reason": "E1", "quote": "Patients with Chronic Liver Disease", "batch": 5}
+{"id": "R119", "decision": "include", "reason": "I1", "quote": "94.2% of all the patients were treated with D-penicillamine", "batch": 5}
+{"id": "R120", "decision": "exclude", "reason": "E2", "quote": "studies with the use of neutron-activation analysis", "batch": 5}
+{"id": "R121", "decision": "exclude", "reason": "E4", "quote": "we synthesized a molecule able to both lower intracellular copper", "batch": 5}
+{"id": "R122", "decision": "exclude", "reason": "E3", "quote": "the case of a sudden unexpected death of a 22-year-old woman", "batch": 5}
+{"id": "R123", "decision": "include", "reason": "I1", "quote": "Twenty-four of the patients were treated with D-penicillamine and pyridoxine, and two were treated with trientine and zinc sulfate", "batch": 5}
+{"id": "R124", "decision": "exclude", "reason": "E3", "quote": "two WD female patients", "batch": 5}
+{"id": "R125", "decision": "include", "reason": "I1", "quote": "d-penicillamine or zinc salts (81 and 17% respectively) were used for treatment", "batch": 5}
+{"id": "R126", "decision": "exclude", "reason": "E3", "quote": "Case Reports", "batch": 5}
+{"id": "R127", "decision": "exclude", "reason": "E1", "quote": "patients with primary biliary cirrhosis", "batch": 5}
+{"id": "R128", "decision": "exclude", "reason": "E3", "quote": "Letter", "batch": 5}
+{"id": "R129", "decision": "exclude", "reason": "E1", "quote": "living with toxic elements", "batch": 5}
+{"id": "R130", "decision": "exclude", "reason": "E3", "quote": "Letter", "batch": 5}
+{"id": "R131", "decision": "exclude", "reason": "E3", "quote": "We describe a case of nephrotic syndrome", "batch": 5}
+{"id": "R132", "decision": "exclude", "reason": "E3", "quote": "a 20-year-old woman with Wilson's disease", "batch": 5}
+{"id": "R133", "decision": "exclude", "reason": "E3", "quote": "PURPOSE OF REVIEW", "batch": 5}
+{"id": "R134", "decision": "unsure", "reason": "U1", "quote": "Seven patients on zinc therapy had a markedly and significantly reduced mean uptake", "batch": 5}
+{"id": "R135", "decision": "unsure", "reason": "U1", "quote": "Six children are well, with regression of clinical disease, two to 10 years after the initiation of chelation therapy", "batch": 5}
+{"id": "R136", "decision": "unsure", "reason": "U1", "quote": "Penicillamine for tubular dysfunction in Wilson's disease", "batch": 5}
+{"id": "R137", "decision": "exclude", "reason": "E1", "quote": "Mowat-Wilson syndrome", "batch": 5}
+{"id": "R138", "decision": "include", "reason": "I1", "quote": "All the patients were initially treated with d-penicillamine", "batch": 6}
+{"id": "R139", "decision": "exclude", "reason": "E1", "quote": "Zinc for prostate disease and other conditions", "batch": 6}
+{"id": "R140", "decision": "unsure", "reason": "U1", "quote": "Lupus-like syndrome induced by D-penicillamine in Wilson's disease", "batch": 6}
+{"id": "R141", "decision": "exclude", "reason": "E3", "quote": "Letter", "batch": 6}
+{"id": "R142", "decision": "exclude", "reason": "E1", "quote": "Neurodegenerative diseases and oxidative stress", "batch": 6}
+{"id": "R143", "decision": "exclude", "reason": "E3", "quote": "A 12-year-old boy presented with a 2-month history", "batch": 6}
+{"id": "R144", "decision": "include", "reason": "I1", "quote": "This article examines the cause of death in 67 patients", "batch": 6}
+{"id": "R145", "decision": "unsure", "reason": "U1", "quote": "Teratogenecity was not seen in the present series with low-dose penicillamine and zinc sulphate", "batch": 6}
+{"id": "R146", "decision": "exclude", "reason": "E3", "quote": "We describe a 19-year-old woman", "batch": 6}
+{"id": "R147", "decision": "exclude", "reason": "E4", "quote": "under simulated physiological conditions", "batch": 6}
+{"id": "R148", "decision": "exclude", "reason": "E3", "quote": "Editorial", "batch": 6}
+{"id": "R149", "decision": "exclude", "reason": "E1", "quote": "Intensive management of hepatic failure", "batch": 6}
+{"id": "R150", "decision": "exclude", "reason": "E4", "quote": "liver ischemia and ischemia-reperfusion", "batch": 6}
+{"id": "R151", "decision": "include", "reason": "I1", "quote": "oral zinc therapy versus penicillamine", "batch": 6}
+{"id": "R152", "decision": "exclude", "reason": "E3", "quote": "Review", "batch": 6}
+{"id": "R153", "decision": "include", "reason": "I1", "quote": "All patients were treated with penicillamine but, in four, triethylene tetramine (TETA) was substituted because of adverse effects", "batch": 6}
+{"id": "R154", "decision": "exclude", "reason": "E1", "quote": "Copper deficiency myelopathy", "batch": 6}
+{"id": "R155", "decision": "exclude", "reason": "E1", "quote": "Trace element risk assessment", "batch": 6}
+{"id": "R156", "decision": "exclude", "reason": "E4", "quote": "quantitative purity test of this drug", "batch": 6}
+{"id": "R157", "decision": "include", "reason": "I1", "quote": "Open-label study of 55 untreated patients", "batch": 6}
+{"id": "R158", "decision": "unsure", "reason": "U1", "quote": "Our experience with the treatment of Wilson's disease by penicillamine", "batch": 6}
+{"id": "R159", "decision": "exclude", "reason": "E2", "quote": "Hepatic changes in the neurological form of Wilson's disease", "batch": 6}
+{"id": "R160", "decision": "exclude", "reason": "E1", "quote": "Improvement of renal functions after embolization of renal AVF", "batch": 7}
+{"id": "R161", "decision": "exclude", "reason": "E4", "quote": "structure and function of heavy metal transport P1B-ATPases", "batch": 7}
+{"id": "R162", "decision": "include", "reason": "I1", "quote": "was evaluated in 19 patients with Wilson's disease", "batch": 7}
+{"id": "R163", "decision": "exclude", "reason": "E3", "quote": "We report a 16-year-old female", "batch": 7}
+{"id": "R164", "decision": "exclude", "reason": "E2", "quote": "Plasma copper and antioxidant status in Wilson's disease", "batch": 7}
+{"id": "R165", "decision": "exclude", "reason": "E3", "quote": "Review", "batch": 7}
+{"id": "R166", "decision": "exclude", "reason": "E3", "quote": "We report onset of symptomatic disease in a presymptomatic patient", "batch": 7}
+{"id": "R167", "decision": "exclude", "reason": "E3", "quote": "Case Reports", "batch": 7}
+{"id": "R168", "decision": "exclude", "reason": "E3", "quote": "Letter", "batch": 7}
+{"id": "R169", "decision": "include", "reason": "I1", "quote": "the disease course in 24 WD patients treated long-term", "batch": 7}
+{"id": "R170", "decision": "exclude", "reason": "E3", "quote": "Case Reports", "batch": 7}
+{"id": "R171", "decision": "exclude", "reason": "E1", "quote": "from privation to pollution", "batch": 7}
+{"id": "R172", "decision": "exclude", "reason": "E1", "quote": "zinc, manganese, and copper in human nutrition", "batch": 7}
+{"id": "R173", "decision": "include", "reason": "I1", "quote": "all patients without encephalopathy at admission received D-penicillamine", "batch": 7}
+{"id": "R174", "decision": "exclude", "reason": "E3", "quote": "Repeat examinations in a de novo patient", "batch": 7}
+{"id": "R175", "decision": "exclude", "reason": "E4", "quote": "guinea pig tissues", "batch": 7}
+{"id": "R176", "decision": "exclude", "reason": "E3", "quote": "case report", "batch": 7}
+{"id": "R177", "decision": "exclude", "reason": "E3", "quote": "a juvenile Wilson's disease case", "batch": 7}
+{"id": "R178", "decision": "exclude", "reason": "E3", "quote": "Review", "batch": 7}
+{"id": "R179", "decision": "exclude", "reason": "E3", "quote": "we report a severe case of esophageal ulcer", "batch": 7}
+{"id": "R180", "decision": "exclude", "reason": "E3", "quote": "we describe liver-related Wilson's disease in two sisters", "batch": 7}
+{"id": "R181", "decision": "exclude", "reason": "E3", "quote": "Here we describe a patient initially diagnosed", "batch": 7}
+{"id": "R182", "decision": "exclude", "reason": "E4", "quote": "mouse model", "batch": 8}
+{"id": "R183", "decision": "include", "reason": "I1", "quote": "The results of chelation treatment of 137 patients presenting with neurological Wilson's disease are described", "batch": 8}
+{"id": "R184", "decision": "unsure", "reason": "U1", "quote": "predictors of the safety for chelation therapy", "batch": 8}
+{"id": "R185", "decision": "include", "reason": "I1", "quote": "D-penicillamine was used as first-line chelator treatment, with a subsequent switch to trientine", "batch": 8}
+{"id": "R186", "decision": "exclude", "reason": "E3", "quote": "Review", "batch": 8}
+{"id": "R187", "decision": "exclude", "reason": "E4", "quote": "LEC rats", "batch": 8}
+{"id": "R188", "decision": "exclude", "reason": "E2", "quote": "Novel mutations of the ATP7B gene", "batch": 8}
+{"id": "R189", "decision": "include", "reason": "I1", "quote": "There was no difference in mortality rate in patients treated with d-penicillamine or zinc sulphate as initial therapy", "batch": 8}
+{"id": "R190", "decision": "exclude", "reason": "E3", "quote": "Case Reports", "batch": 8}
+{"id": "R191", "decision": "exclude", "reason": "E2", "quote": "clinical features and radiological findings relating to the locomotor system", "batch": 8}
+{"id": "R192", "decision": "include", "reason": "I1", "quote": "a cohort of 53 pediatric patients with Wilson's disease", "batch": 8}
+{"id": "R193", "decision": "include", "reason": "I1", "quote": "Patients were treated with oral penicillamine and/or zinc and followed up at 1, 3 and 6 months", "batch": 8}
+{"id": "R194", "decision": "exclude", "reason": "E2", "quote": "modified radiocopper test", "batch": 8}
+{"id": "R195", "decision": "exclude", "reason": "E1", "quote": "systemic lysosomal storage disorders", "batch": 8}
+{"id": "R196", "decision": "exclude", "reason": "E3", "quote": "We describe a six year male child", "batch": 8}
+{"id": "R197", "decision": "include", "reason": "I1", "quote": "All patients were treated with penicillamine and zinc sulphate except one presymptomatic case", "batch": 8}
+{"id": "R198", "decision": "exclude", "reason": "E1", "quote": "Movement disorders", "batch": 8}
+{"id": "R199", "decision": "include", "reason": "I1", "quote": "to evaluate transaminase levels after penicillamine and zinc treatment in children with Wilson's disease", "batch": 8}
+{"id": "R200", "decision": "exclude", "reason": "E2", "quote": "erythrocyte metabolism and oxidative stress as a mechanism for hemolysis", "batch": 8}
+{"id": "R201", "decision": "exclude", "reason": "E3", "quote": "Letter", "batch": 8}
+{"id": "R202", "decision": "include", "reason": "I1", "quote": "Eighteen patients were followed and treated with D-penicillamine alone or in combination with zinc sulphate", "batch": 8}
+{"id": "R203", "decision": "exclude", "reason": "E4", "quote": "Hereditary copper-associated hepatitis in dogs", "batch": 8}
+{"id": "R204", "decision": "exclude", "reason": "E2", "quote": "TWO DIFFERENT COMPONENTS", "batch": 9}
+{"id": "R205", "decision": "include", "reason": "I1", "quote": "To study the efficacy of Penicillamine followed by zinc in treating symptomatic hepatic Wilson's disease", "batch": 9}
+{"id": "R206", "decision": "exclude", "reason": "E1", "quote": "Zinc deficiency: its characterization and treatment", "batch": 9}
+{"id": "R207", "decision": "exclude", "reason": "E2", "quote": "Computed tomography in Wilson disease", "batch": 9}
+{"id": "R208", "decision": "exclude", "reason": "E3", "quote": "Case Reports", "batch": 9}
+{"id": "R209", "decision": "exclude", "reason": "E2", "quote": "A critical evaluation of copper metabolism in Indian Wilson's disease children", "batch": 9}
+{"id": "R210", "decision": "unsure", "reason": "U1", "quote": "Zinc as a treatment for Wilson's disease", "batch": 9}
+{"id": "R211", "decision": "exclude", "reason": "E4", "quote": "newborn rats", "batch": 9}
+{"id": "R212", "decision": "exclude", "reason": "E3", "quote": "Letter", "batch": 9}
+{"id": "R213", "decision": "exclude", "reason": "E3", "quote": "Review", "batch": 9}
+{"id": "R214", "decision": "exclude", "reason": "E2", "quote": "Radiocopper studies in patients with Wilson's disease and their relatives", "batch": 9}
+{"id": "R215", "decision": "exclude", "reason": "E2", "quote": "high prevalence in a mountainous area of Crete", "batch": 9}
+{"id": "R216", "decision": "exclude", "reason": "E1", "quote": "Metal-induced hepatotoxicity", "batch": 9}
+{"id": "R217", "decision": "include", "reason": "I1", "quote": "After initiating treatment, 76.1% of the patients had a stable or improved course of the disease", "batch": 9}
+{"id": "R218", "decision": "include", "reason": "I1", "quote": "To evaluate the efficacy of and adherence to trientine and/or zinc therapy in children with Wilson disease", "batch": 9}
+{"id": "R219", "decision": "include", "reason": "I1", "quote": "to assess the clinical efficacy and safety of chelation treatment with penicillamine (PCA)", "batch": 9}
+{"id": "R220", "decision": "exclude", "reason": "E3", "quote": "2 patients with Wilson's disease who could not tolerate D-penicillamine", "batch": 9}
+{"id": "R221", "decision": "include", "reason": "I1", "quote": "All patients received D-penicillamine but three of them developed serious renal toxic side-effects", "batch": 9}
+{"id": "R222", "decision": "exclude", "reason": "E1", "quote": "Disorders of mineral metabolism", "batch": 9}
+{"id": "R223", "decision": "exclude", "reason": "E3", "quote": "an ultrastructural study of two cases", "batch": 9}
+{"id": "R224", "decision": "include", "reason": "I1", "quote": "patients treated with d-penicillamine (n = 91), trientine (n = 58), and zinc salts (n = 58)", "batch": 9}
+{"id": "R225", "decision": "exclude", "reason": "E4", "quote": "Long-Evans Cinnamon rats", "batch": 9}
+{"id": "R226", "decision": "exclude", "reason": "E3", "quote": "This article deals with the history of D-penicillamine", "batch": 10}
+{"id": "R227", "decision": "include", "reason": "I1", "quote": "Hepatic iron content was significantly increased in penicillamine-treated patients compared with zinc-treated patients", "batch": 10}
+{"id": "R228", "decision": "exclude", "reason": "E1", "quote": "cure of cancer and in the treatment of inflammatory disease", "batch": 10}
+{"id": "R229", "decision": "exclude", "reason": "E3", "quote": "Review", "batch": 10}
+{"id": "R230", "decision": "include", "reason": "I1", "quote": "60 patients with WD treated with zinc and/or penicillamine", "batch": 10}
+{"id": "R231", "decision": "unsure", "reason": "U1", "quote": "Prevention of Wilson's disease in asymptomatic patients", "batch": 10}
+{"id": "R232", "decision": "include", "reason": "I1", "quote": "zinc monotherapy beginning at time of diagnosis to be safe and highly effective", "batch": 10}
+{"id": "R233", "decision": "exclude", "reason": "E3", "quote": "a case report and literature review", "batch": 10}
+{"id": "R234", "decision": "include", "reason": "I1", "quote": "All 17 patients were treated with Penicillamine", "batch": 10}
+{"id": "R235", "decision": "exclude", "reason": "E3", "quote": "Practice Guideline", "batch": 10}
+{"id": "R236", "decision": "exclude", "reason": "E3", "quote": "We report a WD patient", "batch": 10}
+{"id": "R237", "decision": "exclude", "reason": "E3", "quote": "Case Reports", "batch": 10}
+{"id": "R238", "decision": "exclude", "reason": "E3", "quote": "A 37-year-old man presented with intention tremor", "batch": 10}
+{"id": "R239", "decision": "exclude", "reason": "E1", "quote": "Trace elements--a selective survey", "batch": 10}
+{"id": "R240", "decision": "include", "reason": "I1", "quote": "Treatment with either trientine plus zinc or tetrathiomolybdate plus zinc", "batch": 10}
