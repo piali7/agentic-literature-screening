@@ -1,0 +1,65 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Score against experts",
+      "type": "shell",
+      "command": "python3",
+      "windows": {
+        "command": "python"
+      },
+      "args": [
+        "tools/evaluate.py"
+      ],
+      "problemMatcher": []
+    },
+    {
+      "label": "Compare with keyword filter",
+      "type": "shell",
+      "command": "python3",
+      "windows": {
+        "command": "python"
+      },
+      "args": [
+        "tools/baseline.py"
+      ],
+      "problemMatcher": []
+    },
+    {
+      "label": "Compare human and agent time",
+      "type": "shell",
+      "command": "python3",
+      "windows": {
+        "command": "python"
+      },
+      "args": [
+        "tools/compare_time.py"
+      ],
+      "problemMatcher": []
+    },
+    {
+      "label": "Rebuild case study",
+      "type": "shell",
+      "command": "python3",
+      "windows": {
+        "command": "python"
+      },
+      "args": [
+        "tools/build_report.py"
+      ],
+      "problemMatcher": []
+    },
+    {
+      "label": "List papers waiting for a person",
+      "type": "shell",
+      "command": "python3",
+      "windows": {
+        "command": "python"
+      },
+      "args": [
+        "tools/review_queue.py"
+      ],
+      "problemMatcher": []
+    }
+  ]
+}
