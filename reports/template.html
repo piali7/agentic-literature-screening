@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Literature screening agent</title>
+<meta name="claude:search" content="Case study of an AI agent that screened 240 medical papers for a systematic review of Wilson disease drugs. It compares the agent with expert decisions and with human screening time, and lets the reader search every decision and its quoted evidence. White and copper page with large time bars.">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..100,400..800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#17110e);--ink:light-dark(#1c1411,#f6ece6);--soft:light-dark(#665850,#bfaea5);--cu:light-dark(#b34a1f,#e07a4a);--tint:light-dark(#f7e6dc,#2b1d16);--line:light-dark(#dccabf,#4a372d)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Archivo,Arial,sans-serif;overflow-x:clip}
+.band{padding:clamp(32px,5vw,72px) max(5vw,16px)}.in{max-width:1160px;margin:auto}
+h1,h2,.big{font-stretch:78%;line-height:1.05;margin:0;text-wrap:balance}h1{font-size:clamp(34px,5.4vw,58px);font-weight:800;max-width:19ch}h2{font-size:clamp(27px,3.4vw,38px);font-weight:750;margin-bottom:18px}
+h3{font-size:18px;margin:0 0 4px}p{max-width:66ch;margin:0 0 14px}.soft{color:var(--soft)}small{font-size:14px;color:var(--soft)}a{color:var(--cu)}
+.tint{background:var(--tint)}.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:28px 56px}
+:focus-visible{outline:3px solid var(--cu);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style></head><body>
+<style>.hero{background:#b34a1f;color:#fff}.hero p{font-size:19px;margin:18px 0 34px}.bar{margin:0 0 20px}.bar b{display:flex;justify-content:space-between;gap:12px;font-size:18px}.track{display:flex;height:64px;margin-top:6px;background:#8f3813}.track i{display:block;background:#fff}.track i.a{background:#1c1411;min-width:6px}.hero small{color:#ffe9de}</style>
+<header class="band hero"><div class="in">
+<h1>An AI agent screened 240 medical abstracts and kept every study in the final review</h1>
+
+<div class="bar"><b><span>Two people reading titles and abstracts</span><span>240 min</span></b><div class="track"><i style="width:100%"></i></div></div>
+<div class="bar"><b><span>Agent reads the same, one person checks</span><span>40 min</span></b><div class="track"><i class="a" style="width:.84%"></i><i style="width:15.83%"></i></div></div>
+<small>Black is the agent: 2 minutes, measured. White is people: estimated at 30 seconds an abstract, a rate used in published research.</small>
+</div></header>
+<style>.g h3{font-size:22px;color:var(--cu)}.g p{margin:0}.g{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:26px 48px}.hero h1{margin-bottom:32px}</style>
+<section class="band tint"><div class="in g"><div><h3>Problem</h3><p>To find out which treatment works, medical researchers first sort through thousands of papers by hand. Most turn out to be irrelevant.</p></div><div><h3>Solution</h3><p>I built an AI agent that reads each title and abstract, decides if the paper is worth reading in full, and quotes the words behind its decision. When it is unsure, it asks a person.</p></div><div><h3>Result</h3><p>On 240 real papers, it kept all 24 studies that experts had chosen for their final review. Estimated screening time fell from 4 hours to 40 minutes.</p></div></div></section>
+
+<style>.k{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:28px 48px}.big{font-size:clamp(46px,6vw,72px);font-weight:800;color:var(--cu)}.k p{margin:6px 0 0}dl{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:18px 40px;margin:44px 0 0;padding-top:26px;border-top:1px solid var(--line)}dt{font-size:14px;color:var(--soft)}dd{margin:0;font-weight:600}</style>
+<section class="band"><div class="in"><div class="k">
+<div><div class="big">24 of 24</div><p>studies in the experts' final review were kept by the agent</p></div>
+<div><div class="big">83%</div><p>less estimated screening time than two people reading every abstract</p></div>
+<div><div class="big">0.5 s</div><p>of agent time per abstract, including the evidence it had to quote</p></div></div>
+<dl><div><dt>Review question</dt><dd>Which drugs work best for Wilson disease, a rare copper disorder</dd></div><div><dt>Data</dt><dd>SYNERGY+ expert decisions, with papers from PubMed</dd></div><div><dt>Agent</dt><dd>Claude Opus 5.6, following a written workflow</dd></div><div><dt>Project by</dt><dd>Piali Sarkar, December 2026</dd></div></dl></div></section>
+
+<section class="band tint"><div class="in two"><div><h2>The problem: thousands of papers, most of them irrelevant</h2></div><div>
+<p>Wilson disease makes copper build up in the body. Four drugs can treat it, and doctors need to know which works best. A 2019 review set out to answer that by comparing every relevant study.</p>
+<p>Finding those studies was the hard part. The search returned about 3,400 results, and only 26 made the final review. Two people normally check every title and abstract separately, because one missed study can change the answer.</p>
+<p><b>Can an AI agent do the first round of sorting without losing a study that matters?</b></p></div></div></section>
+
+<style>.flow{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:2px;background:var(--line);margin-top:28px;border:1px solid var(--line)}.flow div{background:var(--bg);padding:22px}.flow p{margin:0;font-size:16px}.flow .w{background:var(--ink);color:var(--bg)}</style>
+<section class="band"><div class="in"><h2>The framework: the agent judges, and code does the rest</h2>
+<p>The project uses the WAT framework: Workflows, Agents, Tools. A model that does every step itself makes small errors that add up, so each part has one job.</p>
+<div class="flow"><div><h3>Workflow</h3><p>A plain-language procedure with seven reason codes, taken from the review's own criteria and fixed before the first paper was read.</p></div><div><h3>Agent</h3><p>Reads each paper, picks include, exclude or unsure, and copies out the words that support the choice.</p></div><div><h3>Tools</h3><p>Python scripts that draw the sample, serve batches, time them, and refuse any quote that is not in the paper.</p></div><div class="w"><h3>Then it waits</h3><p>Unsure papers go to a person. The agent is not allowed to settle them.</p></div></div></div></section>
+
+<section class="band tint"><div class="in two"><div><h2>The test: a blind run against real expert decisions</h2></div><div>
+<p>The sample had 240 papers: 24 from the final review, 36 more that experts had read in full, and 180 that they had rejected early. Papers were shuffled, and the expert answers were sealed until every decision was logged.</p>
+<p>The agent included 57, excluded 164, and passed 19 to a person. All 240 quotes passed the check against the paper.</p></div></div></section>
+
+<style>.r{display:grid;grid-template-columns:minmax(0,1fr) 92px;gap:4px 16px;align-items:center;margin-bottom:18px}.r b{grid-column:1/-1}.r .t{height:34px;background:var(--tint)}.r i{display:block;height:100%;background:var(--cu)}.r span{font-weight:700}h3.s{margin:0 0 18px;font-size:21px}</style>
+<section class="band"><div class="in"><h2>The result: every key study kept, and most of the pile removed</h2><p>Of the 240 papers, the agent set aside 164 and left 76 for a person to check.</p>
+<div class="two" style="margin-top:28px"><div><h3 class="s">How much the agent kept for people</h3>
+<div class="r"><b>Studies in the final review</b><div class="t"><i style="width:100%"></i></div><span>24 of 24</span></div>
+<div class="r"><b>Other papers experts read in full</b><div class="t"><i style="width:86.1%"></i></div><span>31 of 36</span></div>
+<div class="r"><b>Papers experts rejected early</b><div class="t"><i style="width:11.7%"></i></div><span>21 of 180</span></div>
+<small>High is good for the first two and low is good for the last. With 24 studies, the true rate for the first could be as low as 86% (95% confidence interval).</small></div>
+<div><h3 class="s">Final-review studies kept, by method</h3>
+<div class="r"><b>Agent</b><div class="t"><i style="width:100%"></i></div><span>24 of 24</span></div>
+<div class="r"><b>Keyword filter</b><div class="t"><i style="width:83.3%"></i></div><span>20 of 24</span></div>
+<p style="margin-top:8px">The filter kept papers that named the disease and a drug. It lost four key studies and still let through 99 of the 180 rejects.</p></div></div></div></section>
+
+<style>table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}th,td{text-align:left;padding:12px 14px 12px 0;border-bottom:1px solid var(--line);vertical-align:top}th{font-size:14px;color:var(--soft);font-weight:500}.sv{font-weight:750;color:var(--cu)}@media(max-width:600px){table{font-size:14px}}</style>
+<section class="band tint"><div class="in"><h2>Human time against agent time</h2><p>Both sides do the same job here: read a title and abstract, then decide whether the full paper is worth reading. Reading all 240 papers end to end is a different job. At about 10 papers a day, it would take one person 24 working days, which is why reviews screen abstracts first. The agent did not read full papers, so that time is not counted as a saving.</p>
+<table><thead><tr><th>Titles and abstracts</th><th>Two people</th><th>Agent + one person</th><th>Saved</th></tr></thead><tbody>
+<tr><td>240 abstracts, 30 s each</td><td>4 h</td><td>40 min</td><td class="sv">83%</td></tr>
+<tr><td>240 abstracts, 60 s each</td><td>8 h</td><td>1 h 18 min</td><td class="sv">84%</td></tr>
+</tbody></table>
+<p style="margin-top:22px">The agent's time was measured from the moment a batch was handed over until its decisions were saved. Nobody timed people on this sample. The human side uses <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC7268596/">30 seconds a record</a>, and 60 seconds as the slow end that <a href="https://arxiv.org/pdf/2603.22327">another review team</a> reports.</p>
+<p>The checking time covers rereading the titles and abstracts of all 76 papers the agent kept. The time to set the project up is left out. Against one person screening alone, the saving is 67%.</p></div></section>
+
+<section class="band"><div class="in"><h2>What I learned</h2><div class="two" style="margin-top:24px">
+<div><h3>"Unsure" saved three key studies</h3><p>Of the 240 papers, 68 had no abstract. Three of those were in the final review, and their titles alone could not settle it. Because the agent had to pass them on instead of guessing, none was lost.</p></div>
+<div><h3>The misses have a pattern</h3><p>Five papers that experts read in full were thrown out. Four were scan, blood-test or review papers that mention treatment along the way. The next version of the workflow should check for that first.</p></div>
+<div><h3>Some disagreements are fair ones</h3><p>The agent kept a 24-patient penicillamine study that experts rejected, probably because it had no comparison group. At this stage, keeping too much costs a minute. Dropping too much costs a study.</p></div>
+<div><h3>What this does not prove</h3><p>This is one review and one run. The papers and the review are public, so the model may have seen them in training. A fair next test is a review published after the model was built.</p></div></div></div></section>
+
+<style>.c{display:flex;flex-wrap:wrap;gap:10px;margin:22px 0}.c input,.c select{font:16px Archivo,Arial,sans-serif;height:46px;padding:0 12px;border:1px solid var(--soft);background:var(--bg);color:var(--ink);border-radius:0}.c input{flex:1 1 260px}.c select{flex:0 1 260px}.d{display:grid;grid-template-columns:110px minmax(0,1fr) 190px;gap:4px 24px;padding:16px 0;border-top:1px solid var(--line)}.d q{display:block;color:var(--soft);font-size:15px;overflow-wrap:anywhere}.d a{color:inherit;font-weight:600}.v{font-weight:750}.v.i{color:var(--cu)}.d small{align-self:start}#more{font:600 16px Archivo,Arial,sans-serif;height:46px;padding:0 22px;background:var(--ink);color:var(--bg);border:0;margin-top:14px;cursor:pointer}@media(max-width:700px){.d{grid-template-columns:1fr}}</style>
+<section class="band tint"><div class="in"><h2>Check every decision yourself</h2><p>Each row shows the agent's choice, the words it relied on, and what the experts did.</p>
+<div class="c"><input id="find" type="search" aria-label="Search titles and evidence" placeholder="Search titles and evidence"><select id="show" aria-label="Filter decisions"><option value="miss">Missed by the agent</option><option value="unsure">Passed to a person</option><option value="final">In the final review</option><option value="extra">Kept, but experts rejected</option><option value="all" selected>All 240 papers</option></select></div>
+<small id="count" aria-live="polite"></small><div id="list"></div><button id="more" type="button">Show more</button></div></section>
+
+<footer class="band"><div class="in"><small>Expert decisions: van der Kuil et al., <a href="https://github.com/asreview/synergy-dataset">SYNERGY+</a> (CC0). Original review: Appenzeller-Herzog et al., <a href="https://doi.org/10.1111/liv.14179">Liver International, 2019</a>. Titles and abstracts: PubMed, U.S. National Library of Medicine; each row links to its paper. A portfolio project, not medical advice.</small></div></footer>
+<script>{
+const D=__DATA__,E={f:'In the final review',a:'Read in full, then rejected',x:'Rejected early'},V={include:'Include',exclude:'Exclude',unsure:'Unsure'};
+const $=i=>document.getElementById(i),esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');let n=12;
+const F={all:()=>1,miss:d=>d.d=='exclude'&&d.e!='x',unsure:d=>d.d=='unsure',final:d=>d.e=='f',extra:d=>d.d!='exclude'&&d.e=='x'};
+const draw=()=>{const q=$('find').value.toLowerCase(),r=D.filter(d=>F[$('show').value](d)&&(d.t+d.q).toLowerCase().includes(q));
+$('count').textContent=r.length+(r.length==1?' paper':' papers');
+$('list').innerHTML=r.slice(0,n).map(d=>`<div class="d"><span class="v ${d.d[0]}">${V[d.d]}</span><div><a href="https://pubmed.ncbi.nlm.nih.gov/${esc(d.p)}/">${esc(d.t)}</a> <small>${esc(d.y)}</small><q>${esc(d.q)}</q></div><small>Experts: ${E[d.e].toLowerCase()}</small></div>`).join('')||'<p>No papers match. Try another word or filter.</p>';$('more').hidden=r.length<=n};
+for(const i of['find','show'])$(i).addEventListener('input',()=>{n=12;draw()});$('more').addEventListener('click',()=>{n+=24;draw()});draw();
+}</script></body></html>

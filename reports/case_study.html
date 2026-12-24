@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Literature screening agent</title>
+<meta name="claude:search" content="Case study of an AI agent that screened 240 medical papers for a systematic review of Wilson disease drugs. It compares the agent with expert decisions and with human screening time, and lets the reader search every decision and its quoted evidence. White and copper page with large time bars.">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..100,400..800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#17110e);--ink:light-dark(#1c1411,#f6ece6);--soft:light-dark(#665850,#bfaea5);--cu:light-dark(#b34a1f,#e07a4a);--tint:light-dark(#f7e6dc,#2b1d16);--line:light-dark(#dccabf,#4a372d)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Archivo,Arial,sans-serif;overflow-x:clip}
+.band{padding:clamp(32px,5vw,72px) max(5vw,16px)}.in{max-width:1160px;margin:auto}
+h1,h2,.big{font-stretch:78%;line-height:1.05;margin:0;text-wrap:balance}h1{font-size:clamp(34px,5.4vw,58px);font-weight:800;max-width:19ch}h2{font-size:clamp(27px,3.4vw,38px);font-weight:750;margin-bottom:18px}
+h3{font-size:18px;margin:0 0 4px}p{max-width:66ch;margin:0 0 14px}.soft{color:var(--soft)}small{font-size:14px;color:var(--soft)}a{color:var(--cu)}
+.tint{background:var(--tint)}.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:28px 56px}
+:focus-visible{outline:3px solid var(--cu);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style></head><body>
+<style>.hero{background:#b34a1f;color:#fff}.hero p{font-size:19px;margin:18px 0 34px}.bar{margin:0 0 20px}.bar b{display:flex;justify-content:space-between;gap:12px;font-size:18px}.track{display:flex;height:64px;margin-top:6px;background:#8f3813}.track i{display:block;background:#fff}.track i.a{background:#1c1411;min-width:6px}.hero small{color:#ffe9de}</style>
+<header class="band hero"><div class="in">
+<h1>An AI agent screened 240 medical abstracts and kept every study in the final review</h1>
+
+<div class="bar"><b><span>Two people reading titles and abstracts</span><span>240 min</span></b><div class="track"><i style="width:100%"></i></div></div>
+<div class="bar"><b><span>Agent reads the same, one person checks</span><span>40 min</span></b><div class="track"><i class="a" style="width:.84%"></i><i style="width:15.83%"></i></div></div>
+<small>Black is the agent: 2 minutes, measured. White is people: estimated at 30 seconds an abstract, a rate used in published research.</small>
+</div></header>
+<style>.g h3{font-size:22px;color:var(--cu)}.g p{margin:0}.g{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:26px 48px}.hero h1{margin-bottom:32px}</style>
+<section class="band tint"><div class="in g"><div><h3>Problem</h3><p>To find out which treatment works, medical researchers first sort through thousands of papers by hand. Most turn out to be irrelevant.</p></div><div><h3>Solution</h3><p>I built an AI agent that reads each title and abstract, decides if the paper is worth reading in full, and quotes the words behind its decision. When it is unsure, it asks a person.</p></div><div><h3>Result</h3><p>On 240 real papers, it kept all 24 studies that experts had chosen for their final review. Estimated screening time fell from 4 hours to 40 minutes.</p></div></div></section>
+
+<style>.k{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:28px 48px}.big{font-size:clamp(46px,6vw,72px);font-weight:800;color:var(--cu)}.k p{margin:6px 0 0}dl{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:18px 40px;margin:44px 0 0;padding-top:26px;border-top:1px solid var(--line)}dt{font-size:14px;color:var(--soft)}dd{margin:0;font-weight:600}</style>
+<section class="band"><div class="in"><div class="k">
+<div><div class="big">24 of 24</div><p>studies in the experts' final review were kept by the agent</p></div>
+<div><div class="big">83%</div><p>less estimated screening time than two people reading every abstract</p></div>
+<div><div class="big">0.5 s</div><p>of agent time per abstract, including the evidence it had to quote</p></div></div>
+<dl><div><dt>Review question</dt><dd>Which drugs work best for Wilson disease, a rare copper disorder</dd></div><div><dt>Data</dt><dd>SYNERGY+ expert decisions, with papers from PubMed</dd></div><div><dt>Agent</dt><dd>Claude Opus 5.6, following a written workflow</dd></div><div><dt>Project by</dt><dd>Piali Sarkar, December 2026</dd></div></dl></div></section>
+
+<section class="band tint"><div class="in two"><div><h2>The problem: thousands of papers, most of them irrelevant</h2></div><div>
+<p>Wilson disease makes copper build up in the body. Four drugs can treat it, and doctors need to know which works best. A 2019 review set out to answer that by comparing every relevant study.</p>
+<p>Finding those studies was the hard part. The search returned about 3,400 results, and only 26 made the final review. Two people normally check every title and abstract separately, because one missed study can change the answer.</p>
+<p><b>Can an AI agent do the first round of sorting without losing a study that matters?</b></p></div></div></section>
+
+<style>.flow{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:2px;background:var(--line);margin-top:28px;border:1px solid var(--line)}.flow div{background:var(--bg);padding:22px}.flow p{margin:0;font-size:16px}.flow .w{background:var(--ink);color:var(--bg)}</style>
+<section class="band"><div class="in"><h2>The framework: the agent judges, and code does the rest</h2>
+<p>The project uses the WAT framework: Workflows, Agents, Tools. A model that does every step itself makes small errors that add up, so each part has one job.</p>
+<div class="flow"><div><h3>Workflow</h3><p>A plain-language procedure with seven reason codes, taken from the review's own criteria and fixed before the first paper was read.</p></div><div><h3>Agent</h3><p>Reads each paper, picks include, exclude or unsure, and copies out the words that support the choice.</p></div><div><h3>Tools</h3><p>Python scripts that draw the sample, serve batches, time them, and refuse any quote that is not in the paper.</p></div><div class="w"><h3>Then it waits</h3><p>Unsure papers go to a person. The agent is not allowed to settle them.</p></div></div></div></section>
+
+<section class="band tint"><div class="in two"><div><h2>The test: a blind run against real expert decisions</h2></div><div>
+<p>The sample had 240 papers: 24 from the final review, 36 more that experts had read in full, and 180 that they had rejected early. Papers were shuffled, and the expert answers were sealed until every decision was logged.</p>
+<p>The agent included 57, excluded 164, and passed 19 to a person. All 240 quotes passed the check against the paper.</p></div></div></section>
+
+<style>.r{display:grid;grid-template-columns:minmax(0,1fr) 92px;gap:4px 16px;align-items:center;margin-bottom:18px}.r b{grid-column:1/-1}.r .t{height:34px;background:var(--tint)}.r i{display:block;height:100%;background:var(--cu)}.r span{font-weight:700}h3.s{margin:0 0 18px;font-size:21px}</style>
+<section class="band"><div class="in"><h2>The result: every key study kept, and most of the pile removed</h2><p>Of the 240 papers, the agent set aside 164 and left 76 for a person to check.</p>
+<div class="two" style="margin-top:28px"><div><h3 class="s">How much the agent kept for people</h3>
+<div class="r"><b>Studies in the final review</b><div class="t"><i style="width:100%"></i></div><span>24 of 24</span></div>
+<div class="r"><b>Other papers experts read in full</b><div class="t"><i style="width:86.1%"></i></div><span>31 of 36</span></div>
+<div class="r"><b>Papers experts rejected early</b><div class="t"><i style="width:11.7%"></i></div><span>21 of 180</span></div>
+<small>High is good for the first two and low is good for the last. With 24 studies, the true rate for the first could be as low as 86% (95% confidence interval).</small></div>
+<div><h3 class="s">Final-review studies kept, by method</h3>
+<div class="r"><b>Agent</b><div class="t"><i style="width:100%"></i></div><span>24 of 24</span></div>
+<div class="r"><b>Keyword filter</b><div class="t"><i style="width:83.3%"></i></div><span>20 of 24</span></div>
+<p style="margin-top:8px">The filter kept papers that named the disease and a drug. It lost four key studies and still let through 99 of the 180 rejects.</p></div></div></div></section>
+
+<style>table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}th,td{text-align:left;padding:12px 14px 12px 0;border-bottom:1px solid var(--line);vertical-align:top}th{font-size:14px;color:var(--soft);font-weight:500}.sv{font-weight:750;color:var(--cu)}@media(max-width:600px){table{font-size:14px}}</style>
+<section class="band tint"><div class="in"><h2>Human time against agent time</h2><p>Both sides do the same job here: read a title and abstract, then decide whether the full paper is worth reading. Reading all 240 papers end to end is a different job. At about 10 papers a day, it would take one person 24 working days, which is why reviews screen abstracts first. The agent did not read full papers, so that time is not counted as a saving.</p>
+<table><thead><tr><th>Titles and abstracts</th><th>Two people</th><th>Agent + one person</th><th>Saved</th></tr></thead><tbody>
+<tr><td>240 abstracts, 30 s each</td><td>4 h</td><td>40 min</td><td class="sv">83%</td></tr>
+<tr><td>240 abstracts, 60 s each</td><td>8 h</td><td>1 h 18 min</td><td class="sv">84%</td></tr>
+</tbody></table>
+<p style="margin-top:22px">The agent's time was measured from the moment a batch was handed over until its decisions were saved. Nobody timed people on this sample. The human side uses <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC7268596/">30 seconds a record</a>, and 60 seconds as the slow end that <a href="https://arxiv.org/pdf/2603.22327">another review team</a> reports.</p>
+<p>The checking time covers rereading the titles and abstracts of all 76 papers the agent kept. The time to set the project up is left out. Against one person screening alone, the saving is 67%.</p></div></section>
+
+<section class="band"><div class="in"><h2>What I learned</h2><div class="two" style="margin-top:24px">
+<div><h3>"Unsure" saved three key studies</h3><p>Of the 240 papers, 68 had no abstract. Three of those were in the final review, and their titles alone could not settle it. Because the agent had to pass them on instead of guessing, none was lost.</p></div>
+<div><h3>The misses have a pattern</h3><p>Five papers that experts read in full were thrown out. Four were scan, blood-test or review papers that mention treatment along the way. The next version of the workflow should check for that first.</p></div>
+<div><h3>Some disagreements are fair ones</h3><p>The agent kept a 24-patient penicillamine study that experts rejected, probably because it had no comparison group. At this stage, keeping too much costs a minute. Dropping too much costs a study.</p></div>
+<div><h3>What this does not prove</h3><p>This is one review and one run. The papers and the review are public, so the model may have seen them in training. A fair next test is a review published after the model was built.</p></div></div></div></section>
+
+<style>.c{display:flex;flex-wrap:wrap;gap:10px;margin:22px 0}.c input,.c select{font:16px Archivo,Arial,sans-serif;height:46px;padding:0 12px;border:1px solid var(--soft);background:var(--bg);color:var(--ink);border-radius:0}.c input{flex:1 1 260px}.c select{flex:0 1 260px}.d{display:grid;grid-template-columns:110px minmax(0,1fr) 190px;gap:4px 24px;padding:16px 0;border-top:1px solid var(--line)}.d q{display:block;color:var(--soft);font-size:15px;overflow-wrap:anywhere}.d a{color:inherit;font-weight:600}.v{font-weight:750}.v.i{color:var(--cu)}.d small{align-self:start}#more{font:600 16px Archivo,Arial,sans-serif;height:46px;padding:0 22px;background:var(--ink);color:var(--bg);border:0;margin-top:14px;cursor:pointer}@media(max-width:700px){.d{grid-template-columns:1fr}}</style>
+<section class="band tint"><div class="in"><h2>Check every decision yourself</h2><p>Each row shows the agent's choice, the words it relied on, and what the experts did.</p>
+<div class="c"><input id="find" type="search" aria-label="Search titles and evidence" placeholder="Search titles and evidence"><select id="show" aria-label="Filter decisions"><option value="miss">Missed by the agent</option><option value="unsure">Passed to a person</option><option value="final">In the final review</option><option value="extra">Kept, but experts rejected</option><option value="all" selected>All 240 papers</option></select></div>
+<small id="count" aria-live="polite"></small><div id="list"></div><button id="more" type="button">Show more</button></div></section>
+
+<footer class="band"><div class="in"><small>Expert decisions: van der Kuil et al., <a href="https://github.com/asreview/synergy-dataset">SYNERGY+</a> (CC0). Original review: Appenzeller-Herzog et al., <a href="https://doi.org/10.1111/liv.14179">Liver International, 2019</a>. Titles and abstracts: PubMed, U.S. National Library of Medicine; each row links to its paper. A portfolio project, not medical advice.</small></div></footer>
+<script>{
+const D=[
+{"p": "25682188", "t": "The protection conferred by chelation therapy in post-MI diabetics might be replicated by high-dose zinc supplementation.", "y": "2015", "d": "exclude", "q": "post-MI diabetics", "e": "x"},
+{"p": "5547815", "t": "The varied manifestations of Wilson's disease.", "y": "1971", "d": "unsure", "q": "The varied manifestations of Wilson's disease", "e": "x"},
+{"p": "25142911", "t": "Simultaneous monitoring of cerebral metal accumulation in an experimental model of Wilson's disease by laser ablation inductively coupled plasma mass spectrometry.", "y": "2014", "d": "exclude", "q": "Atp7b null mice", "e": "x"},
+{"p": "19066958", "t": "Triethylene tetramine dihydrochloride (trientine) in children with Wilson disease: experience at King's College Hospital and review of the literature.", "y": "2009", "d": "include", "q": "retrospective review of the medical notes of 16 of 96 (17%) children diagnosed with WD", "e": "a"},
+{"p": "4171810", "t": "Prevention of Wilson's disease by penicillamine?", "y": "1968", "d": "unsure", "q": "Prevention of Wilson's disease by penicillamine?", "e": "x"},
+{"p": "14444631", "t": "[The effects of penicillamine and versenate in the treatment of Wilson's disease and lead poisoning].", "y": "1959", "d": "unsure", "q": "The effects of penicillamine and versenate in the treatment of Wilson's disease", "e": "a"},
+{"p": "7878232", "t": "[Cerebral magnetic resonance in Wilson's disease].", "y": "1994", "d": "exclude", "q": "typical and atypical MR findings of brain abnormalities in Wilson's disease", "e": "x"},
+{"p": "28602929", "t": "Hereditary Multiple Cerebral Cavernous Malformations Associated with Wilson Disease and Multiple Lipomatosis.", "y": "2017", "d": "exclude", "q": "We report on a patient with 2 Mendelian diseases", "e": "x"},
+{"p": "3214981", "t": "[A disorder with low serum copper level, dementia, dysarthria, gait disturbance and involuntary movements].", "y": "1988", "d": "exclude", "q": "Case Reports", "e": "x"},
+{"p": "28578978", "t": "Modality of treatment and potential outcome of Wilson disease in Taiwan: A population-based longitudinal study.", "y": "2018", "d": "include", "q": "Fifty four of all subjects (81.8%) started the treatment with d-penicillamine, compared with zinc (12.1%) and trientine (6.1%)", "e": "f"},
+{"p": "20553312", "t": "Mapping brain metals to evaluate therapies for neurodegenerative disease.", "y": "2011", "d": "exclude", "q": "evaluate therapies for neurodegenerative disease", "e": "x"},
+{"p": "4199472", "t": "Wilson's disease in the United Kingdom and Taiwan. I. General characteristics of 142 cases and prognosis. II. A genetic analysis of 88 cases.", "y": "1973", "d": "unsure", "q": "General characteristics of 142 cases and prognosis", "e": "f"},
+{"p": "30255238", "t": "Immunoglobulin A nephropathy secondary to Wilson's disease: a case report and literature review.", "y": "2019", "d": "exclude", "q": "a case report and literature review", "e": "x"},
+{"p": "4525517", "t": "[Stomatitis caused by D-penicillamine].", "y": "1973", "d": "unsure", "q": "Stomatitis caused by D-penicillamine", "e": "x"},
+{"p": "19338486", "t": "Effect of D-penicillamine on liver fibrosis and inflammation in Wilson disease.", "y": "2008", "d": "include", "q": "The degree of fibrosis was significantly lower in the D-penicillamine group than it was in the non-D-penicillamine group", "e": "a"},
+{"p": "6793904", "t": "Recurrent abdominal colic as the sole symptom of Wilson's Disease: case report.", "y": "1981", "d": "exclude", "q": "case report", "e": "x"},
+{"p": "12760731", "t": "D-penicillamine and plasmapheresis in acute liver failure secondary to Wilson's disease.", "y": "2003", "d": "exclude", "q": "We report a case of a 19-year-old woman", "e": "x"},
+{"p": "10076789", "t": "Wilson's disease with concomitant beta thalassaemia and factor V deficiency.", "y": "1998", "d": "exclude", "q": "A case of late presentation of Wilson's disease", "e": "x"},
+{"p": "13772042", "t": "[Essential hepatorenal form of Wilson's disease in a brother and a sister and its treatment with penicillamine].", "y": "1961", "d": "exclude", "q": "in a brother and a sister", "e": "x"},
+{"p": "16970921", "t": "Effects of copper metabolism on neurological functions in Wistar and Wilson's disease model rats.", "y": "2006", "d": "exclude", "q": "Wilson's disease model rats", "e": "x"},
+{"p": "20417464", "t": "Clinical features and therapeutic response in Taiwanese children with Wilson's disease: 12 years of experience in a single center.", "y": "2010", "d": "include", "q": "All patients had improved liver function tests and hemoglobin levels after treatment with D-penicillamine, trientine and zinc", "e": "a"},
+{"p": "5742073", "t": "What Wilson's disease and its treatment have taught us about the metabolism of copper. Observations in 27 cases.", "y": "1968", "d": "unsure", "q": "Observations in 27 cases", "e": "f"},
+{"p": "2736129", "t": "[A case of Wilson's disease recovering from severe brain damage--special reference to trientine and D-penicillamine therapy].", "y": "1989", "d": "exclude", "q": "A case of Wilson's disease recovering", "e": "x"},
+{"p": "24661374", "t": "Zinc monotherapy is effective in Wilson's disease patients with mild liver disease diagnosed in childhood: a retrospective study.", "y": "2014", "d": "include", "q": "we evaluated long-term outcomes of three treatment regimens (D-penicillamine, zinc or both)", "e": "f"},
+{"p": "27294509", "t": "Zeb2 recruits HDAC-NuRD to inhibit Notch and controls Schwann cell differentiation and remyelination.", "y": "2016", "d": "exclude", "q": "in mice", "e": "x"},
+{"p": "28753182", "t": "Early Onset of Wilson Disease: Diagnostic Challenges.", "y": "2017", "d": "include", "q": "Sixteen patients were treated with zinc salts and 5 with D-penicillamine", "e": "a"},
+{"p": "20333789", "t": "Wilson disease: histopathological correlations with treatment on follow-up liver biopsies.", "y": "2010", "d": "include", "q": "12 WD patients treated with zinc and/or penicillamine who underwent multiple follow-up liver biopsies", "e": "f"},
+{"p": "12064213", "t": "[Wilson's disease. Clinical presentation, treatment and evolution in 21 cases].", "y": "2002", "d": "include", "q": "The treatment was based on D-penicillamine and/or zinc sulfate", "e": "a"},
+{"p": "82772", "t": "Oral zinc in Wilson's disease.", "y": "1978", "d": "exclude", "q": "Letter", "e": "x"},
+{"p": "17382611", "t": "Wilson disease--a practical approach to diagnosis, treatment and follow-up.", "y": "2007", "d": "exclude", "q": "Review", "e": "x"},
+{"p": "15806570", "t": "Wilson's disease presenting with an unusual cough.", "y": "2005", "d": "exclude", "q": "A 26-year-old man developed an unusual repetitive, nonproductive cough", "e": "x"},
+{"p": "30423186", "t": "Wilson's Disease: A Review for the General Pediatrician.", "y": "2018", "d": "exclude", "q": "A Review for the General Pediatrician", "e": "x"},
+{"p": "20732822", "t": "Partial status epilepticus induced by hypocupremia in a patient with Wilson's disease.", "y": "2010", "d": "exclude", "q": "We report a patient presenting with partial status epilepticus", "e": "x"},
+{"p": "17190918", "t": "Optimizing therapy of seizures in patients with renal or hepatic dysfunction.", "y": "2006", "d": "exclude", "q": "Patients with epilepsy may suffer from renal or hepatic diseases", "e": "x"},
+{"p": "9106287", "t": "Atypical MRI features of Wilson's disease: high signal in globus pallidus on T1-weighted images.", "y": "1997", "d": "exclude", "q": "Atypical MRI features of Wilson's disease", "e": "x"},
+{"p": "12892020", "t": "[From gene to disease; Wilson disease: copper storage due to mutations in ATP7B].", "y": "2003", "d": "exclude", "q": "Letter", "e": "x"},
+{"p": "13362281", "t": "Penicillamine, a new oral therapy for Wilson's disease.", "y": "1956", "d": "unsure", "q": "Penicillamine, a new oral therapy for Wilson's disease", "e": "x"},
+{"p": "9248126", "t": "Fulminant hepatic failure as the first manifestation of Wilson disease: a report of two cases.", "y": "1997", "d": "exclude", "q": "a report of two cases", "e": "x"},
+{"p": "1993498", "t": "Prognosis of Wilsonian chronic active hepatitis.", "y": "1991", "d": "include", "q": "Treated patients received D-penicillamine or trientine for a total of 264 patient-years", "e": "a"},
+{"p": "14713890", "t": "Treatment of Wilson's disease with zinc. XVIII. Initial treatment of the hepatic decompensation presentation with trientine and zinc.", "y": "2003", "d": "include", "q": "We have treated 9 patients who presented with hepatic decompensation resulting from Wilson's disease with a combination of trientine and zinc", "e": "a"},
+{"p": "17063115", "t": "Diagnosis and management of Wilson's disease: results of a single center experience.", "y": "2006", "d": "include", "q": "All patients had been initially treated with either penicillamine (23) or zinc sulfate (12)", "e": "f"},
+{"p": "2350924", "t": "[High field magnetic resonance imaging in Wilson's disease].", "y": "1990", "d": "exclude", "q": "Magnetic resonance imaging studies on 3 cases with Wilson's disease", "e": "x"},
+{"p": "15614251", "t": "Value of an enzymatic assay for the determination of serum ceruloplasmin.", "y": "2004", "d": "exclude", "q": "We compared the immunologic measurement with the enzymatic assessment of oxidase activity", "e": "x"},
+{"p": "27249898", "t": "Wilson's Disease in Thai Children between 2000 and 2012 at King Chulalongkorn Memorial Hospital.", "y": "2016", "d": "include", "q": "Chelation therapy was the first line of therapy for all patients except one", "e": "a"},
+{"p": "20846112", "t": "Chelation therapies: a chemical and biochemical perspective.", "y": "2010", "d": "exclude", "q": "In this review the chemical characteristics, properties and uses of the most common chelating agents", "e": "x"},
+{"p": "3827691", "t": "Clinical assessment of 31 patients with Wilson's disease. Correlations with structural changes on magnetic resonance imaging.", "y": "1987", "d": "include", "q": "Of the 90% of patients who were first treated with penicillamine, 31% deteriorated initially despite therapy", "e": "a"},
+{"p": "6939890", "t": "Wilson's disease.", "y": "1981", "d": "exclude", "q": "The author reviews the pathophysiology of the disorder", "e": "x"},
+{"p": "4750215", "t": "Elastosis perforans serpiginosa during penicillamine therapy for Wilson disease.", "y": "1973", "d": "unsure", "q": "Elastosis perforans serpiginosa during penicillamine therapy for Wilson disease", "e": "x"},
+{"p": "8859064", "t": "Treatment of Wilson disease with ammonium tetrathiomolybdate. II. Initial therapy in 33 neurologically affected patients and follow-up with zinc therapy.", "y": "1996", "d": "include", "q": "An open study of 33 patients treated for 8 weeks each", "e": "a"},
+{"p": "4847708", "t": "Hemolytic anemia of Wilson's disease.", "y": "1974", "d": "exclude", "q": "Hemolytic anemia of Wilson's disease", "e": "x"},
+{"p": "1977004", "t": "Evoked potentials in assessment and follow-up of patients with Wilson's disease.", "y": "1990", "d": "include", "q": "Treatment of 9 patients with Wilson's disease was prospectively studied", "e": "x"},
+{"p": "19248187", "t": "Liver disease in pregnancy.", "y": "2009", "d": "exclude", "q": "Liver disease in pregnancy", "e": "x"},
+{"p": "24547944", "t": "Treatment of Wilson's disease motor complications with deep brain stimulation.", "y": "2014", "d": "exclude", "q": "deep brain stimulation", "e": "x"},
+{"p": "3312808", "t": "Hepatic copper and metallothionein distribution in Wilson's disease (hepatolenticular degeneration).", "y": "1987", "d": "exclude", "q": "Hepatic copper and metallothionein distribution in Wilson's disease", "e": "x"},
+{"p": "20216412", "t": "Diagnosis and management of acute liver failure.", "y": "2010", "d": "exclude", "q": "Diagnosis and management of acute liver failure", "e": "x"},
+{"p": "19473354", "t": "Long-term outcome in Serbian patients with Wilson disease.", "y": "2009", "d": "include", "q": "After initiation of treatment (d-penicillamine and zinc salts), 79% of patients had a stable or improved course of disease", "e": "f"},
+{"p": "3572198", "t": "Zinc-copper interaction provides a novel and apparently effective alternative therapy for Wilson's disease.", "y": "1987", "d": "exclude", "q": "Editorial", "e": "x"},
+{"p": "10896082", "t": "Wilson disease: diagnostic dilemmas?", "y": "2000", "d": "exclude", "q": "Letter", "e": "x"},
+{"p": "23565442", "t": "Refractory rickets due to Fanconi's Syndrome secondary to Wilson's disease.", "y": "2012", "d": "exclude", "q": "We present a case of refractory rickets", "e": "x"},
+{"p": "23538074", "t": "Nutrients for prevention and treatment of mental health disorders.", "y": "2013", "d": "exclude", "q": "Nutrients for prevention and treatment of mental health disorders", "e": "x"},
+{"p": "15622480", "t": "Recent clinical features of Wilson's disease with hepatic presentation.", "y": "2004", "d": "include", "q": "All patients were treated with either D-penicillamine or trientine chloride, or both", "e": "f"},
+{"p": "3792921", "t": "Wilson's disease: clinical presentation and use of prognostic index.", "y": "1986", "d": "include", "q": "the results of treatment in Wilson's disease are so dependent on the stage at which penicillamine therapy is started", "e": "x"},
+{"p": "8456122", "t": "Molecular genetics and zinc-copper interactions in human Wilson's disease and canine copper toxicosis.", "y": "1993", "d": "exclude", "q": "Review", "e": "x"},
+{"p": "28288851", "t": "Clinically distinct presentations of copper deficiency myeloneuropathy and cytopenias in a patient using excessive zinc-containing denture adhesive.", "y": "2017", "d": "exclude", "q": "excessive zinc-containing denture adhesive", "e": "x"},
+{"p": "18942895", "t": "[Wilson's disease--a rare thought present condition].", "y": "2008", "d": "exclude", "q": "Editorial", "e": "x"},
+{"p": "16007400", "t": "D-Penicillamine improved laparoscopic and histological findings of the liver in a patient with Wilson's disease: 3-year follow-up after diagnosis of Coombs-negative hemolytic anemia of Wilson's disease.", "y": "2005", "d": "exclude", "q": "We report a 13-year-old girl", "e": "x"},
+{"p": "7204691", "t": "Porphyria cutanea tarda complicating Wilson's disease.", "y": "1981", "d": "exclude", "q": "A young woman is described in whom symptomatic porphyria cutanea tarda", "e": "x"},
+{"p": "715173", "t": "The urinary excretion of radiocopper in presymptomatic and symptomatic Wilson's disease, heterozygotes and controls: its significance in diagnosis and management.", "y": "1978", "d": "exclude", "q": "to study the pattern of excretion of copper", "e": "x"},
+{"p": "23542331", "t": "Efficacy and safety of oral chelators in treatment of patients with Wilson disease.", "y": "2013", "d": "include", "q": "326 patients receiving D-penicillamine and 141 receiving trientine", "e": "f"},
+{"p": "19053885", "t": "The use of copper-lowering therapy with tetrathiomolybdate in medicine.", "y": "2009", "d": "exclude", "q": "We have reviewed the last 10 years of literature on TM therapy", "e": "x"},
+{"p": "27397642", "t": "Metallo-pathways to Alzheimer's disease: lessons from genetic disorders of copper trafficking.", "y": "2016", "d": "exclude", "q": "lessons from genetic disorders of copper trafficking", "e": "x"},
+{"p": "26626635", "t": "The role of zinc in liver cirrhosis.", "y": "2016", "d": "exclude", "q": "The role of zinc in liver cirrhosis", "e": "x"},
+{"p": "20399203", "t": "The transition metals copper and iron in neurodegenerative diseases.", "y": "2010", "d": "exclude", "q": "copper and iron in neurodegenerative diseases", "e": "x"},
+{"p": "7434982", "t": "[immunohistologic findings of kidney biopsies in Wilson's disease].", "y": "1980", "d": "include", "q": "In 9 of these patients a slight (4 patients) or a strong proteinuria (5 patients) appeared during the therapy with D-penicillamine", "e": "x"},
+{"p": "24797718", "t": "Importance of adequate decoppering in Wilson's disease.", "y": "2014", "d": "exclude", "q": "Letter", "e": "x"},
+{"p": "19368639", "t": "Education and imaging. Hepatobiliary and pancreatic: hypersensitivity pneumonitis induced by penicillamine.", "y": "2009", "d": "exclude", "q": "Case Reports", "e": "x"},
+{"p": "8333453", "t": "Copper disposition of the fetus and placenta in a patient with untreated Wilson's disease.", "y": "1993", "d": "exclude", "q": "A patient with untreated Wilson's disease", "e": "x"},
+{"p": "15279036", "t": "[Pathogenesis and treatment of Wilson's disease].", "y": "2003", "d": "exclude", "q": "Authors review the pathogenesis, symptoms and diagnosis of Wilson's disease", "e": "x"},
+{"p": "703070", "t": "[Monocytic neck lymphadenitis with morbileiform exanthema as side effect of penicillamine therapy of infantile Wilson's diseases].", "y": "1978", "d": "exclude", "q": "Case Reports", "e": "x"},
+{"p": "8410043", "t": "Geographic variations in Wilson's disease.", "y": "1993", "d": "exclude", "q": "Review", "e": "a"},
+{"p": "1370780", "t": "Detailed evaluation of evoked potentials in Wilson's disease.", "y": "1992", "d": "exclude", "q": "Detailed evoked potentials (EPs) were studied in 52 patients", "e": "x"},
+{"p": "786524", "t": "The diagnostic application of specific anti-procollagen sera. I. Analysis of skin biopsies.", "y": "1976", "d": "exclude", "q": "The diagnostic application of specific anti-procollagen sera", "e": "x"},
+{"p": "24262340", "t": "Punched holes in globus pallidi: a novel neuroimaging finding in Wilson disease.", "y": "2014", "d": "exclude", "q": "Case Reports", "e": "x"},
+{"p": "1428152", "t": "Wilson's disease: initial worsening of neurologic syndrome with penicillamine therapy.", "y": "1992", "d": "exclude", "q": "Case Reports", "e": "x"},
+{"p": "22826023", "t": "Ataxia-telangiectasia or neurologic Wilson's disease: when strong family history becomes a diagnostic bias.", "y": "2013", "d": "exclude", "q": "Letter", "e": "x"},
+{"p": "26071888", "t": "Early neurological worsening in patients with Wilson's disease.", "y": "2015", "d": "include", "q": "Disease duration, treatment type (d-penicillamine or zinc sulfate)", "e": "f"},
+{"p": "830278", "t": "Neonatal abnormalities associated with D-penicillamine treatment during pregnancy.", "y": "1977", "d": "exclude", "q": "Letter", "e": "x"},
+{"p": "8183467", "t": "Wilson's disease: MRI with clinical correlation.", "y": "1994", "d": "exclude", "q": "MRI is an efficient method for studying involvement of the central nervous system in Wilson's disease", "e": "x"},
+{"p": "19224314", "t": "Acquired hepatocerebral degeneration.", "y": "2009", "d": "exclude", "q": "Acquired hepatocerebral degeneration", "e": "x"},
+{"p": "21185835", "t": "Zinc monotherapy is not as effective as chelating agents in treatment of Wilson disease.", "y": "2011", "d": "include", "q": "We assessed long-term outcomes of different treatments", "e": "f"},
+{"p": "7976229", "t": "Motor impairment in Wilson's disease. 3: The clinical impact of pyramidal tract involvement.", "y": "1994", "d": "exclude", "q": "Magnetic brain stimulation was performed on 24 patients with Wilson's disease", "e": "x"},
+{"p": "8540540", "t": "Mechanisms of pennicillamine and zinc in the treatment of Wilson's disease.", "y": "1995", "d": "exclude", "q": "Letter", "e": "x"},
+{"p": "18056688", "t": "Transcranial magnetic stimulation in child neurology: current and future directions.", "y": "2008", "d": "exclude", "q": "Transcranial magnetic stimulation in child neurology", "e": "x"},
+{"p": "8936358", "t": "Effects of long-term treatment in Wilson's disease with D-penicillamine and zinc sulphate.", "y": "1996", "d": "include", "q": "34 patients received d-P and 33 Zn as the primary treatment", "e": "f"},
+{"p": "8815159", "t": "Neurological impairment and recovery in Wilson's disease: evidence from PET and MRI.", "y": "1996", "d": "exclude", "q": "positron emission tomography (PET)", "e": "a"},
+{"p": "5021554", "t": "Chronic hepatitis as a first manifestation of Wilson's disease.", "y": "1972", "d": "unsure", "q": "Chronic hepatitis as a first manifestation of Wilson's disease", "e": "x"},
+{"p": "29375214", "t": "Clinically diagnosed late-onset fulminant Wilson's disease without cirrhosis: A case report.", "y": "2018", "d": "exclude", "q": "A case report", "e": "x"},
+{"p": "8135612", "t": "[Wilson disease, IgA glomerulonephritis and vascular purpura: an incidental association?].", "y": "1993", "d": "exclude", "q": "Case Reports", "e": "x"},
+{"p": "16053699", "t": "Phase 2 trial of copper depletion and penicillamine as antiangiogenesis therapy of glioblastoma.", "y": "2005", "d": "exclude", "q": "newly diagnosed glioblastoma multiforme", "e": "x"},
+{"p": "22730635", "t": "Good response with zinc acetate monotherapy in an adolescent affected by severe Wilson disease.", "y": "2012", "d": "exclude", "q": "We describe a 17-year-old girl", "e": "x"},
+{"p": "23109455", "t": "Response to different therapeutic approaches in Wilson disease. A long-term follow up study.", "y": "2012", "d": "include", "q": "Our aim was to assess treatment response to different therapies in a cohort of WD patients", "e": "f"},
+{"p": "20586723", "t": "Turning tumor-promoting copper into an anti-cancer weapon via high-throughput chemistry.", "y": "2010", "d": "exclude", "q": "high-throughput chemistry", "e": "x"},
+{"p": "24447648", "t": "D-penicillamine versus zinc sulfate as first-line therapy for Wilson's disease.", "y": "2014", "d": "include", "q": "receiving either D-penicillamine (DPA) or zinc sulfate (ZS) as first-line therapy", "e": "f"},
+{"p": "3886537", "t": "Wilson's disease and copper metabolism--a review.", "y": "1985", "d": "exclude", "q": "a review", "e": "x"},
+{"p": "23050060", "t": "The molecular basis of memory.", "y": "2012", "d": "exclude", "q": "The molecular basis of memory", "e": "x"},
+{"p": "7498669", "t": "Diagnosis of Wilson's disease in an asymptomatic sibling by DNA linkage analysis.", "y": "1995", "d": "exclude", "q": "Diagnosis of Wilson's disease in an asymptomatic sibling", "e": "x"},
+{"p": "23503979", "t": "[Wilson's disease in the child: apropos of 20 cases].", "y": "2013", "d": "unsure", "q": "apropos of 20 cases", "e": "a"},
+{"p": "17449133", "t": "Re-evaluation of the penicillamine challenge test in the diagnosis of Wilson's disease in children.", "y": "2007", "d": "exclude", "q": "penicillamine challenge test in the diagnosis of Wilson's disease", "e": "x"},
+{"p": "15892619", "t": "Copper lowering therapy with tetrathiomolybdate as an antiangiogenic strategy in cancer.", "y": "2005", "d": "exclude", "q": "antiangiogenic strategy in cancer", "e": "x"},
+{"p": "20625962", "t": "Persistence with treatment in patients with Wilson disease.", "y": "2010", "d": "include", "q": "Our analysis did not reveal differences in persistence with d-penicillamine and zinc sulphate use or efficacy of prescribed medication", "e": "x"},
+{"p": "6605118", "t": "Penicillamine-induced myasthenia in rheumatoid arthritis: its clinical and genetic features.", "y": "1983", "d": "exclude", "q": "18 patients with rheumatoid arthritis", "e": "x"},
+{"p": "26613405", "t": "The plausibility of maternal toxicant exposure and nutritional status as contributing factors to the risk of autism spectrum disorders.", "y": "2017", "d": "exclude", "q": "risk of autism spectrum disorders", "e": "x"},
+{"p": "26851839", "t": "Subclinical neurological involvement does not develop if Wilson's disease is treated early.", "y": "2016", "d": "include", "q": "Patients were undergoing treatment with penicillamine (7 patients) or zinc salts (31 patients)", "e": "a"},
+{"p": "28433106", "t": "Novel perspectives on Wilson disease treatment.", "y": "2017", "d": "exclude", "q": "Review", "e": "x"},
+{"p": "7067951", "t": "[Diagnostic value and meaning of radiocopper loading test abnormalities in Wilson's disease (author's transl)].", "y": "1982", "d": "exclude", "q": "radiocopper loading test abnormalities in Wilson's disease", "e": "x"},
+{"p": "12044251", "t": "Diagnosis and treatment of Wilson's disease.", "y": "2002", "d": "exclude", "q": "Review", "e": "x"},
+{"p": "18230710", "t": "Cold comfort pharm.", "y": "2008", "d": "exclude", "q": "Case Reports", "e": "x"},
+{"p": "29342898", "t": "Associations between Zinc Deficiency and Metabolic Abnormalities in Patients with Chronic Liver Disease.", "y": "2018", "d": "exclude", "q": "Patients with Chronic Liver Disease", "e": "x"},
+{"p": "21552664", "t": "Wilson's disease in southern Brazil: a 40-year follow-up study.", "y": "2011", "d": "include", "q": "94.2% of all the patients were treated with D-penicillamine", "e": "a"},
+{"p": "5458332", "t": "Muscle copper, zinc, and manganese levels in Wilson's disease: studies with the use of neutron-activation analysis.", "y": "1970", "d": "exclude", "q": "studies with the use of neutron-activation analysis", "e": "x"},
+{"p": "21155609", "t": "Hepatocyte targeting and intracellular copper chelation by a thiol-containing glycocyclopeptide.", "y": "2011", "d": "exclude", "q": "we synthesized a molecule able to both lower intracellular copper", "e": "x"},
+{"p": "17849244", "t": "Significance of copper determination in late onset of Wilson's disease.", "y": "2007", "d": "exclude", "q": "the case of a sudden unexpected death of a 22-year-old woman", "e": "x"},
+{"p": "22473403", "t": "Wilson's disease: an analysis of 28 Brazilian children.", "y": "2012", "d": "include", "q": "Twenty-four of the patients were treated with D-penicillamine and pyridoxine, and two were treated with trientine and zinc sulfate", "e": "a"},
+{"p": "20384464", "t": "Oral complications associated with D-penicillamine treatment for Wilson disease: a clinicopathologic report.", "y": "2010", "d": "exclude", "q": "two WD female patients", "e": "x"},
+{"p": "20958917", "t": "Long-term follow-up of Wilson disease: natural history, treatment, mutations analysis and phenotypic correlation.", "y": "2011", "d": "include", "q": "d-penicillamine or zinc salts (81 and 17% respectively) were used for treatment", "e": "f"},
+{"p": "26051032", "t": "Edema and Cirrhosis Caused by Wilson's Disease.", "y": "2015", "d": "exclude", "q": "Case Reports", "e": "x"},
+{"p": "7261402", "t": "Possible errors in sampling percutaneous liver biopsies for determination of trace element status: application to patients with primary biliary cirrhosis.", "y": "1981", "d": "exclude", "q": "patients with primary biliary cirrhosis", "e": "x"},
+{"p": "2353802", "t": "Routine screen for Wilson's disease?", "y": "1990", "d": "exclude", "q": "Letter", "e": "x"},
+{"p": "26553940", "t": "Essentially deadly: living with toxic elements: Humans and plants have evolved various mechanisms to deal with and even adopt toxic heavy metals.", "y": "2015", "d": "exclude", "q": "living with toxic elements", "e": "x"},
+{"p": "26863385", "t": "Aberrance of Serum Zinc and Free Copper Level in Wilson Disease.", "y": "2016", "d": "exclude", "q": "Letter", "e": "x"},
+{"p": "23342748", "t": "[Nephrotic syndrome after treatment with d-penicillamine in a pediatric patient with Wilson's disease].", "y": "2012", "d": "exclude", "q": "We describe a case of nephrotic syndrome", "e": "x"},
+{"p": "16416415", "t": "Painless legs moving toes in a patient with Wilson's disease.", "y": "2006", "d": "exclude", "q": "a 20-year-old woman with Wilson's disease", "e": "x"},
+{"p": "15703644", "t": "Inherited metabolic liver disease.", "y": "2004", "d": "exclude", "q": "PURPOSE OF REVIEW", "e": "x"},
+{"p": "3799705", "t": "Treatment of Wilson's disease with zinc. II. Validation of oral 64copper with copper balance.", "y": "1986", "d": "unsure", "q": "Seven patients on zinc therapy had a markedly and significantly reduced mean uptake", "e": "a"},
+{"p": "3773810", "t": "Wilson's disease in childhood. A plea for increased awareness.", "y": "1986", "d": "unsure", "q": "Six children are well, with regression of clinical disease, two to 10 years after the initiation of chelation therapy", "e": "x"},
+{"p": "4171778", "t": "Penicillamine for tubular dysfunction in Wilson's disease.", "y": "1968", "d": "unsure", "q": "Penicillamine for tubular dysfunction in Wilson's disease", "e": "x"},
+{"p": "17932455", "t": "Nonsense mutations of the ZFHX1B gene in two Japanese girls with Mowat-Wilson syndrome.", "y": "2007", "d": "exclude", "q": "Mowat-Wilson syndrome", "e": "x"},
+{"p": "15156603", "t": "Results of treatment of Wilson's disease--own observations.", "y": "2003", "d": "include", "q": "All the patients were initially treated with d-penicillamine", "e": "a"},
+{"p": "15054912", "t": "Zinc for prostate disease and other conditions: a little evidence, a lot of hype, and a significant potential problem.", "y": "2004", "d": "exclude", "q": "Zinc for prostate disease and other conditions", "e": "x"},
+{"p": "4100034", "t": "Lupus-like syndrome induced by D-penicillamine in Wilson's disease.", "y": "1971", "d": "unsure", "q": "Lupus-like syndrome induced by D-penicillamine in Wilson's disease", "e": "x"},
+{"p": "24888462", "t": "Epidermolysis bullosa acquisita-like eruption with anticollagen VII autoantibodies induced by D-penicillamine in Wilson disease.", "y": "2014", "d": "exclude", "q": "Letter", "e": "x"},
+{"p": "15031734", "t": "Neurodegenerative diseases and oxidative stress.", "y": "2004", "d": "exclude", "q": "Neurodegenerative diseases and oxidative stress", "e": "x"},
+{"p": "3199280", "t": "Wilson's disease associated with pancreatitis.", "y": "1988", "d": "exclude", "q": "A 12-year-old boy presented with a 2-month history", "e": "x"},
+{"p": "17712859", "t": "Cause of death in Wilson disease.", "y": "2007", "d": "include", "q": "This article examines the cause of death in 67 patients", "e": "a"},
+{"p": "14675607", "t": "Successful pregnancies and abortions in symptomatic and asymptomatic Wilson's disease.", "y": "2004", "d": "unsure", "q": "Teratogenecity was not seen in the present series with low-dose penicillamine and zinc sulphate", "e": "x"},
+{"p": "11472373", "t": "Haemolytic onset of Wilson disease in a patient with homozygous truncation of ATP7B at Arg1319.", "y": "2001", "d": "exclude", "q": "We describe a 19-year-old woman", "e": "x"},
+{"p": "512660", "t": "The formation and nature of the mixed valence copper-D-penicillamine-chloride cluster in aqueous solution and its relevance to the treatment of Wilson's disease.", "y": "1979", "d": "exclude", "q": "under simulated physiological conditions", "e": "x"},
+{"p": "24729990", "t": "The trientine crisis in Canada: a call to advocacy.", "y": "2014", "d": "exclude", "q": "Editorial", "e": "x"},
+{"p": "16791758", "t": "Intensive management of hepatic failure.", "y": "2006", "d": "exclude", "q": "Intensive management of hepatic failure", "e": "x"},
+{"p": "17987273", "t": "Liver ischemia and ischemia-reperfusion induces and trafficks the multi-specific metal transporter Atp7b to bile duct canaliculi: possible preferential transport of iron into bile.", "y": "2008", "d": "exclude", "q": "liver ischemia and ischemia-reperfusion", "e": "x"},
+{"p": "3776618", "t": "The treatment of Wilson's disease in paediatrics: oral zinc therapy versus penicillamine.", "y": "1986", "d": "include", "q": "oral zinc therapy versus penicillamine", "e": "a"},
+{"p": "3050468", "t": "Wilson's disease: yesterday, today, and tomorrow.", "y": "1988", "d": "exclude", "q": "Review", "e": "x"},
+{"p": "3561699", "t": "Neurological abnormalities in Wilson's disease are reversible.", "y": "1987", "d": "include", "q": "All patients were treated with penicillamine but, in four, triethylene tetramine (TETA) was substituted because of adverse effects", "e": "a"},
+{"p": "20232210", "t": "Copper deficiency myelopathy.", "y": "2010", "d": "exclude", "q": "Copper deficiency myelopathy", "e": "x"},
+{"p": "14550763", "t": "Trace element risk assessment: essentiality vs. toxicity.", "y": "2003", "d": "exclude", "q": "Trace element risk assessment", "e": "x"},
+{"p": "17626718", "t": "Validated, stability-indicated quantitative purity test for triethylenetetramine tetrachlorhydrate by automated multiple development.", "y": "2007", "d": "exclude", "q": "quantitative purity test of this drug", "e": "x"},
+{"p": "12633149", "t": "Treatment of Wilson disease with ammonium tetrathiomolybdate: III. Initial therapy in a total of 55 neurologically affected patients and follow-up with zinc therapy.", "y": "2003", "d": "include", "q": "Open-label study of 55 untreated patients", "e": "a"},
+{"p": "14014350", "t": "[Our experience with the treatment of Wilson's disease by penicillamine].", "y": "1963", "d": "unsure", "q": "Our experience with the treatment of Wilson's disease by penicillamine", "e": "x"},
+{"p": "6081668", "t": "[Hepatic changes in the neurological form of Wilson's disease].", "y": "1967", "d": "exclude", "q": "Hepatic changes in the neurological form of Wilson's disease", "e": "x"},
+{"p": "20820779", "t": "Improvement of renal functions after embolization of renal AVF in a patient who had been on dialysis for 5 years.", "y": "2011", "d": "exclude", "q": "Improvement of renal functions after embolization of renal AVF", "e": "x"},
+{"p": "17219055", "t": "The structure and function of heavy metal transport P1B-ATPases.", "y": "2007", "d": "exclude", "q": "structure and function of heavy metal transport P1B-ATPases", "e": "x"},
+{"p": "7583074", "t": "Long-term treatment of Wilson's disease with triethylene tetramine dihydrochloride (trientine).", "y": "1995", "d": "include", "q": "was evaluated in 19 patients with Wilson's disease", "e": "x"},
+{"p": "21516016", "t": "Acute nonimmune hemolytic anemia without fulminant hepatitis in Wilson disease.", "y": "2011", "d": "exclude", "q": "We report a 16-year-old female", "e": "x"},
+{"p": "7731761", "t": "Plasma copper and antioxidant status in Wilson's disease.", "y": "1995", "d": "exclude", "q": "Plasma copper and antioxidant status in Wilson's disease", "e": "a"},
+{"p": "7004979", "t": "[Wilson's disease: physiopathology, clinical aspects and therapy].", "y": "1980", "d": "exclude", "q": "Review", "e": "x"},
+{"p": "18310797", "t": "Failure of prophylactic zinc in Wilson disease.", "y": "2008", "d": "exclude", "q": "We report onset of symptomatic disease in a presymptomatic patient", "e": "x"},
+{"p": "28099829", "t": "Case 2-2017. An 18-Year-Old Woman with Acute Liver Failure.", "y": "2017", "d": "exclude", "q": "Case Reports", "e": "x"},
+{"p": "23582262", "t": "Obliterating bronchiolitis in a patient treated with (D)-penicillamine.", "y": "2013", "d": "exclude", "q": "Letter", "e": "x"},
+{"p": "20042865", "t": "Wilson's disease: long-term follow-up of a cohort of 24 patients treated with D-penicillamine.", "y": "2010", "d": "include", "q": "the disease course in 24 WD patients treated long-term", "e": "x"},
+{"p": "12359384", "t": "Wilson disease manifested primarily as amenorrhea and accompanying thrombocytopenia.", "y": "2002", "d": "exclude", "q": "Case Reports", "e": "x"},
+{"p": "4718893", "t": "Metals--from privation to pollution.", "y": "1973", "d": "exclude", "q": "from privation to pollution", "e": "x"},
+{"p": "1090398", "t": "Newer aspects of the roles of zinc, manganese, and copper in human nutrition.", "y": "1975", "d": "exclude", "q": "zinc, manganese, and copper in human nutrition", "e": "x"},
+{"p": "11358907", "t": "Wilson's disease with severe hepatic insufficiency: beneficial effects of early administration of D-penicillamine.", "y": "2001", "d": "include", "q": "all patients without encephalopathy at admission received D-penicillamine", "e": "f"},
+{"p": "7622700", "t": "MRI of the brain in Wilson disease: T2 signal loss under therapy.", "y": "1995", "d": "exclude", "q": "Repeat examinations in a de novo patient", "e": "a"},
+{"p": "9251169", "t": "Influence of 3,4-dihydroxybenzoic acid on metal ion concentrations in guinea pig tissues after copper intoxication.", "y": "1997", "d": "exclude", "q": "guinea pig tissues", "e": "x"},
+{"p": "9654718", "t": "[Wilson disease and pregnancy. Review of the literature and case report].", "y": "1998", "d": "exclude", "q": "case report", "e": "x"},
+{"p": "6027022", "t": "[On the course and therapy of a juvenile Wilson's disease case].", "y": "1967", "d": "exclude", "q": "a juvenile Wilson's disease case", "e": "x"},
+{"p": "17505988", "t": "Hereditary iron and copper deposition: diagnostics, pathogenesis and therapeutics.", "y": "2007", "d": "exclude", "q": "Review", "e": "x"},
+{"p": "25234939", "t": "A severe case of esophageal ulcer causing a tight stricture despite long-term D-penicillamine treatment.", "y": "2014", "d": "exclude", "q": "we report a severe case of esophageal ulcer", "e": "x"},
+{"p": "8692598", "t": "[Wilson disease with HCV infections].", "y": "1995", "d": "exclude", "q": "we describe liver-related Wilson's disease in two sisters", "e": "x"},
+{"p": "30026388", "t": "Exome sequencing of an adolescent with nonalcoholic fatty liver disease identifies a clinically actionable case of Wilson disease.", "y": "2018", "d": "exclude", "q": "Here we describe a patient initially diagnosed", "e": "x"},
+{"p": "26409215", "t": "Long-term metabolic correction of Wilson's disease in a murine model by gene therapy.", "y": "2016", "d": "exclude", "q": "mouse model", "e": "x"},
+{"p": "8369040", "t": "Chelation treatment of neurological Wilson's disease.", "y": "1993", "d": "include", "q": "The results of chelation treatment of 137 patients presenting with neurological Wilson's disease are described", "e": "a"},
+{"p": "17154398", "t": "Revised King's College score for liver transplantation in adult patients with Wilson's disease.", "y": "2007", "d": "unsure", "q": "predictors of the safety for chelation therapy", "e": "x"},
+{"p": "30576569", "t": "Hepatic manifestations of Wilson's disease: 12-year experience in a Swiss tertiary referral centre.", "y": "2018", "d": "include", "q": "D-penicillamine was used as first-line chelator treatment, with a subsequent switch to trientine", "e": "f"},
+{"p": "16550035", "t": "Inherited metabolic liver disease.", "y": "2006", "d": "exclude", "q": "Review", "e": "x"},
+{"p": "8571404", "t": "Mechanisms of selective copper removal by tetrathiomolybdate from metallothionein in LEC rats.", "y": "1996", "d": "exclude", "q": "LEC rats", "e": "x"},
+{"p": "10721669", "t": "Novel mutations of the ATP7B gene in Japanese patients with Wilson disease.", "y": "2000", "d": "exclude", "q": "Novel mutations of the ATP7B gene", "e": "x"},
+{"p": "15742108", "t": "Wilson's disease-cause of mortality in 164 patients during 1992-2003 observation period.", "y": "2005", "d": "include", "q": "There was no difference in mortality rate in patients treated with d-penicillamine or zinc sulphate as initial therapy", "e": "f"},
+{"p": "6452467", "t": "Ultrastructure of penicillamine-induced skin lesions.", "y": "1981", "d": "exclude", "q": "Case Reports", "e": "x"},
+{"p": "857745", "t": "Arthropathy of Wilson's disease. Study of clinical and radiological features in 32 patients.", "y": "1977", "d": "exclude", "q": "clinical features and radiological findings relating to the locomotor system", "e": "x"},
+{"p": "23885147", "t": "Gastrointestinal side effects in children with Wilson's disease treated with zinc sulphate.", "y": "2013", "d": "include", "q": "a cohort of 53 pediatric patients with Wilson's disease", "e": "a"},
+{"p": "24356057", "t": "Worsening of Wilson disease following penicillamine therapy.", "y": "2014", "d": "include", "q": "Patients were treated with oral penicillamine and/or zinc and followed up at 1, 3 and 6 months", "e": "a"},
+{"p": "7363808", "t": "[Wilson' disease: rapid diagnosis and differentiation of heterozygous and homozygous carriers with 64CuCl2 (author's transl)].", "y": "1980", "d": "exclude", "q": "modified radiocopper test", "e": "x"},
+{"p": "23794426", "t": "[Therapy for systemic metabolic disorders based on the detection of basic corneal landmarks in childhood].", "y": "2013", "d": "exclude", "q": "systemic lysosomal storage disorders", "e": "x"},
+{"p": "28690716", "t": "Wilson's disease and diagnostic conundrum in a low income country.", "y": "2017", "d": "exclude", "q": "We describe a six year male child", "e": "x"},
+{"p": "22055589", "t": "A clinical study of Wilson's disease: The experience of a single Egyptian Paediatric Hepatology Unit.", "y": "2011", "d": "include", "q": "All patients were treated with penicillamine and zinc sulphate except one presymptomatic case", "e": "a"},
+{"p": "15110162", "t": "Movement disorders.", "y": "2004", "d": "exclude", "q": "Movement disorders", "e": "x"},
+{"p": "15448420", "t": "Serum transaminases in children with Wilson's disease.", "y": "2004", "d": "include", "q": "to evaluate transaminase levels after penicillamine and zinc treatment in children with Wilson's disease", "e": "f"},
+{"p": "16549536", "t": "Erythrocyte metabolism and antioxidant status of patients with Wilson disease with hemolytic anemia.", "y": "2006", "d": "exclude", "q": "erythrocyte metabolism and oxidative stress as a mechanism for hemolysis", "e": "x"},
+{"p": "1736779", "t": "Wilson disease--penicillamine therapy and late presentation.", "y": "1992", "d": "exclude", "q": "Letter", "e": "x"},
+{"p": "12824712", "t": "Clinical presentation and treatment of Wilson's disease: a single-centre experience.", "y": "2003", "d": "include", "q": "Eighteen patients were followed and treated with D-penicillamine alone or in combination with zinc sulphate", "e": "a"},
+{"p": "23583003", "t": "Urinary excretion of copper, zinc and iron with and without D-penicillamine administration in relation to hepatic copper concentration in dogs.", "y": "2013", "d": "exclude", "q": "Hereditary copper-associated hepatitis in dogs", "e": "x"},
+{"p": "14129061", "t": "HEPATOLENTICULAR DEGENERATION (WILSON'S DISEASE). TWO DIFFERENT COMPONENTS.", "y": "1964", "d": "exclude", "q": "TWO DIFFERENT COMPONENTS", "e": "a"},
+{"p": "29457214", "t": "Maintenance zinc therapy after initial penicillamine chelation to treat symptomatic hepatic Wilson's disease in resource constrained setting.", "y": "2018", "d": "include", "q": "To study the efficacy of Penicillamine followed by zinc in treating symptomatic hepatic Wilson's disease", "e": "a"},
+{"p": "15206115", "t": "Zinc deficiency: its characterization and treatment.", "y": "2004", "d": "exclude", "q": "Zinc deficiency: its characterization and treatment", "e": "x"},
+{"p": "7192819", "t": "Computed tomography in Wilson disease.", "y": "1981", "d": "exclude", "q": "Computed tomography in Wilson disease", "e": "x"},
+{"p": "9374982", "t": "28-year-old man with renal insufficiency and jaundice.", "y": "1997", "d": "exclude", "q": "Case Reports", "e": "x"},
+{"p": "9881519", "t": "A critical evaluation of copper metabolism in Indian Wilson's disease children with special reference to their phenotypes and relatives.", "y": "1998", "d": "exclude", "q": "A critical evaluation of copper metabolism in Indian Wilson's disease children", "e": "x"},
+{"p": "4070288", "t": "Zinc as a treatment for Wilson's disease--an orphan among orphans.", "y": "1985", "d": "unsure", "q": "Zinc as a treatment for Wilson's disease", "e": "x"},
+{"p": "15657943", "t": "Effect of D-penicillamine on rat lung elastin cross-linking during the perinatal period.", "y": "2006", "d": "exclude", "q": "newborn rats", "e": "x"},
+{"p": "10440022", "t": "Schizophrenia-like symptoms in the Westphal-Strümpell form of Wilson's disease.", "y": "1999", "d": "exclude", "q": "Letter", "e": "x"},
+{"p": "9575447", "t": "Wilson disease in 1998: genetic, diagnostic and therapeutic aspects.", "y": "1998", "d": "exclude", "q": "Review", "e": "x"},
+{"p": "5914113", "t": "Radiocopper studies in patients with Wilson's disease and their relatives.", "y": "1966", "d": "exclude", "q": "Radiocopper studies in patients with Wilson's disease and their relatives", "e": "x"},
+{"p": "15845031", "t": "Wilson disease: high prevalence in a mountainous area of Crete.", "y": "2005", "d": "exclude", "q": "high prevalence in a mountainous area of Crete", "e": "x"},
+{"p": "8723319", "t": "Metal-induced hepatotoxicity.", "y": "1996", "d": "exclude", "q": "Metal-induced hepatotoxicity", "e": "x"},
+{"p": "16709660", "t": "Clinical presentation, diagnosis and long-term outcome of Wilson's disease: a cohort study.", "y": "2007", "d": "include", "q": "After initiating treatment, 76.1% of the patients had a stable or improved course of the disease", "e": "f"},
+{"p": "17460493", "t": "Wilson disease in children: serum aminotransferases and urinary copper on triethylene tetramine dihydrochloride (trientine) treatment.", "y": "2007", "d": "include", "q": "To evaluate the efficacy of and adherence to trientine and/or zinc therapy in children with Wilson disease", "e": "a"},
+{"p": "24142730", "t": "Clinical efficacy and safety of chelation treatment with typical penicillamine in cross combination with DMPS repeatedly for Wilson's disease.", "y": "2013", "d": "include", "q": "to assess the clinical efficacy and safety of chelation treatment with penicillamine (PCA)", "e": "a"},
+{"p": "1307347", "t": "Wilson's disease treatment by triethylene tetramine dihydrochloride (trientine, 2HCl): long-term observations.", "y": "1992", "d": "exclude", "q": "2 patients with Wilson's disease who could not tolerate D-penicillamine", "e": "x"},
+{"p": "1842189", "t": "[Hepatolenticular degeneration: evaluation of neurological course in 76 treated cases].", "y": "1991", "d": "include", "q": "All patients received D-penicillamine but three of them developed serious renal toxic side-effects", "e": "a"},
+{"p": "6277535", "t": "Disorders of mineral metabolism.", "y": "1982", "d": "exclude", "q": "Disorders of mineral metabolism", "e": "x"},
+{"p": "7142522", "t": "Penicillamine induced elastosis perforans serpiginosa: an ultrastructural study of two cases.", "y": "1982", "d": "exclude", "q": "an ultrastructural study of two cases", "e": "x"},
+{"p": "26067812", "t": "Concomitant immune-related events in Wilson disease: implications for monitoring chelator therapy.", "y": "2016", "d": "include", "q": "patients treated with d-penicillamine (n = 91), trientine (n = 58), and zinc salts (n = 58)", "e": "f"},
+{"p": "1370162", "t": "D-penicillamine prevents the development of hepatitis in Long-Evans Cinnamon rats with abnormal copper metabolism.", "y": "1992", "d": "exclude", "q": "Long-Evans Cinnamon rats", "e": "x"},
+{"p": "503243", "t": "[D-Penacillamine. From constituent of penicillins to significant drug].", "y": "1979", "d": "exclude", "q": "This article deals with the history of D-penicillamine", "e": "x"},
+{"p": "17994470", "t": "Effect of penicillamine and zinc on iron metabolism in Wilson's disease.", "y": "2007", "d": "include", "q": "Hepatic iron content was significantly increased in penicillamine-treated patients compared with zinc-treated patients", "e": "a"},
+{"p": "25194954", "t": "The promise of copper lowering therapy with tetrathiomolybdate in the cure of cancer and in the treatment of inflammatory disease.", "y": "2014", "d": "exclude", "q": "cure of cancer and in the treatment of inflammatory disease", "e": "x"},
+{"p": "16840991", "t": "[Wilson disease].", "y": "2006", "d": "exclude", "q": "Review", "e": "x"},
+{"p": "23011036", "t": "Histologic evolution and long-term outcome of Wilson's disease: results of a single-center experience.", "y": "2013", "d": "include", "q": "60 patients with WD treated with zinc and/or penicillamine", "e": "f"},
+{"p": "5635646", "t": "Prevention of Wilson's disease in asymptomatic patients.", "y": "1968", "d": "unsure", "q": "Prevention of Wilson's disease in asymptomatic patients", "e": "f"},
+{"p": "21970993", "t": "Zinc monotherapy from time of diagnosis for young pediatric patients with presymptomatic Wilson disease.", "y": "2011", "d": "include", "q": "zinc monotherapy beginning at time of diagnosis to be safe and highly effective", "e": "x"},
+{"p": "29907136", "t": "Wilson's disease combined with systemic lupus erythematosus: a case report and literature review.", "y": "2018", "d": "exclude", "q": "a case report and literature review", "e": "x"},
+{"p": "3752894", "t": "Wilson's disease revisited in the tropics.", "y": "1986", "d": "include", "q": "All 17 patients were treated with Penicillamine", "e": "x"},
+{"p": "12774027", "t": "A practice guideline on Wilson disease.", "y": "2003", "d": "exclude", "q": "Practice Guideline", "e": "x"},
+{"p": "24726229", "t": "Delayed appearance of wing-beating tremor after liver transplantation in a patient with Wilson disease.", "y": "2014", "d": "exclude", "q": "We report a WD patient", "e": "x"},
+{"p": "1050367", "t": "Wilson's disease: a rare genetic disorder.", "y": "1976", "d": "exclude", "q": "Case Reports", "e": "x"},
+{"p": "11479773", "t": "Ultrastructural identification of iron and copper accumulation in the liver of a male patient with Wilson disease.", "y": "2001", "d": "exclude", "q": "A 37-year-old man presented with intention tremor", "e": "x"},
+{"p": "1090397", "t": "Trace elements--a selective survey.", "y": "1975", "d": "exclude", "q": "Trace elements--a selective survey", "e": "x"},
+{"p": "16606763", "t": "Treatment of Wilson disease with ammonium tetrathiomolybdate: IV. Comparison of tetrathiomolybdate and trientine in a double-blind study of treatment of the neurologic presentation of Wilson disease.", "y": "2006", "d": "include", "q": "Treatment with either trientine plus zinc or tetrathiomolybdate plus zinc", "e": "f"}
+],E={f:'In the final review',a:'Read in full, then rejected',x:'Rejected early'},V={include:'Include',exclude:'Exclude',unsure:'Unsure'};
+const $=i=>document.getElementById(i),esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');let n=12;
+const F={all:()=>1,miss:d=>d.d=='exclude'&&d.e!='x',unsure:d=>d.d=='unsure',final:d=>d.e=='f',extra:d=>d.d!='exclude'&&d.e=='x'};
+const draw=()=>{const q=$('find').value.toLowerCase(),r=D.filter(d=>F[$('show').value](d)&&(d.t+d.q).toLowerCase().includes(q));
+$('count').textContent=r.length+(r.length==1?' paper':' papers');
+$('list').innerHTML=r.slice(0,n).map(d=>`<div class="d"><span class="v ${d.d[0]}">${V[d.d]}</span><div><a href="https://pubmed.ncbi.nlm.nih.gov/${esc(d.p)}/">${esc(d.t)}</a> <small>${esc(d.y)}</small><q>${esc(d.q)}</q></div><small>Experts: ${E[d.e].toLowerCase()}</small></div>`).join('')||'<p>No papers match. Try another word or filter.</p>';$('more').hidden=r.length<=n};
+for(const i of['find','show'])$(i).addEventListener('input',()=>{n=12;draw()});$('more').addEventListener('click',()=>{n+=24;draw()});draw();
+}</script></body></html>
